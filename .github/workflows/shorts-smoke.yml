@@ -1,0 +1,65 @@
+name: Vertical Shorts Preview and QA
+on:
+  push:
+    paths:
+      - 'shorts.cfg'
+      - 'shorts_catalog.json'
+      - 'scenes/shorts_gallery.py'
+      - 'theory_studio/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'projects/**'
+      - 'requirements.txt'
+      - '.github/workflows/shorts-smoke.yml'
+  pull_request:
+    paths:
+      - 'shorts.cfg'
+      - 'shorts_catalog.json'
+      - 'scenes/shorts_gallery.py'
+      - 'theory_studio/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'projects/**'
+      - 'requirements.txt'
+      - '.github/workflows/shorts-smoke.yml'
+  workflow_dispatch:
+jobs:
+  portrait_preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install native render dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential pkg-config libcairo2-dev libpango1.0-dev ffmpeg texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-science dvisvgm fonts-noto-cjk
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q theory_studio scenes scripts tests
+      - name: Render native portrait preview
+        run: python scripts/render_short.py light-cone-short --preview
+      - name: Run technical QA and record exact preview evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p shorts-artifacts
+          video="$(find media/shorts -type f -name LightConeShort.mp4 ! -path '*/partial_movie_files/*' -print -quit)"
+          test -n "$video"
+          cp "$video" shorts-artifacts/LightConeShort-preview.mp4
+          python scripts/qa_video.py shorts-artifacts/LightConeShort-preview.mp4 --profile preview --json-out shorts-artifacts/preview-qa.json
+          cp projects/light-cone-causality/manifest.json shorts-artifacts/manifest-preview.json
+          python scripts/project_evidence.py shorts-artifacts/manifest-preview.json render preview shorts-artifacts/LightConeShort-preview.mp4 shorts-artifacts/preview-qa.json --source-commit "$GITHUB_SHA"
+          python scripts/project_status.py shorts-artifacts/manifest-preview.json --verify-preview shorts-artifacts/LightConeShort-preview.mp4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vertical-short-preview-and-qa
+          path: |
+            shorts-artifacts/
+            media/shorts/videos/**/LightConeShort.mp4
+          retention-days: 14
+          if-no-files-found: warn

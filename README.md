@@ -2,6 +2,24 @@
 
 A public, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
+## Version 0.3 — Three-agent vertical short-video workflow
+
+- Native 9:16 portrait production: 540×960 / 15 fps previews and 1080×1920 / 30 fps final renders. No cropped landscape videos.
+- Original 32-second LightConeShort, a 3D causal-concept explainer with eight purposeful motion/camera beats.
+- Three independent roles: production engineer, mathematics/physics examiner, and cinematic quality examiner.
+- Technical QA for actual MP4s (decode, file hash, dimensions, fps, duration and conservative motion/blank-frame candidates).
+- Evidence gate: separate scientific and cinematic reviewer identities, exact Git source/video SHA-256, 90/100 threshold, critical defects block release.
+- Complete [Muse onboarding & handoff](agents/muse_handoff.md), [collaboration protocol](agents/collaboration_protocol.md), [production workflow](docs/short_form_workflow.md) and review/brief templates.
+- CI renders the preview and uploads QA evidence; final rendering and publishing remain approval-gated. The repository does not itself launch persistent AI agents.
+
+```bash
+python scripts/render_short.py --list
+python scripts/render_short.py light-cone-short --preview
+python scripts/render_short.py light-cone-short  # final only after preview gate
+python scripts/qa_video.py path/to/preview.mp4 --profile preview --json-out preview-qa.json
+python scripts/project_status.py projects/light-cone-causality/manifest.json
+```
+
 ## Version 0.2 — cinematic theory studio
 
 Five cinematic demonstration scenes with 3D orbit, elevation and reverse viewpoints, push-in and pull-back framing, screen-fixed captions, staggered reveals, controllable surfaces and moving spatial slices. The 2D camera zooms onto calculus details. See [cinematic direction](docs/cinematic_direction.md) for the reusable camera and motion components.

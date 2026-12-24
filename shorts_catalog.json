@@ -1,0 +1,24 @@
+{
+  "version": "0.3.0",
+  "purpose": "Original vertical mathematics and theoretical physics explainers; visual-only previews with no music or external assets.",
+  "scenes": [
+    {
+      "id": "light-cone-short",
+      "scene": "LightConeShort",
+      "path": "scenes/shorts_gallery.py",
+      "topic": "Special relativity: what an event can causally reach",
+      "aspect_ratio": "9:16",
+      "planned_duration_seconds": 32.0,
+      "format": "caption-led silent animation",
+      "science": {
+        "model": "Flat 2+1 dimensional spacetime (two spatial axes and ct); equal unit axes, one spatial dimension omitted",
+        "assumptions": "Potential signal propagation at or below light speed in flat spacetime, no actual causation inferred",
+        "sources": [
+          "https://www.einstein-online.info/en/spacetime/",
+          "https://www.einstein-online.info/en/explandict/light-cone/"
+        ]
+      },
+      "review_status": "source-code and model tests pending render and independent visual review"
+    }
+  ]
+}

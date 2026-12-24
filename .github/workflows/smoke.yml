@@ -1,7 +1,35 @@
-name: Science animation smoke tests
+name: Landscape science animation smoke tests
 on:
   push:
+    paths:
+      - 'requirements.txt'
+      - 'manim.cfg'
+      - 'catalog.json'
+      - 'scenes/lesson_gallery.py'
+      - 'scenes/reused_surfaces.py'
+      - 'scenes/cinematic_gallery.py'
+      - 'theory_studio/models.py'
+      - 'theory_studio/visuals.py'
+      - 'theory_studio/camera_plan.py'
+      - 'theory_studio/cinematics.py'
+      - 'theory_studio/cinema_style.py'
+      - 'theory_studio/cinema_models.py'
+      - 'theory_studio/motion.py'
   pull_request:
+    paths:
+      - 'requirements.txt'
+      - 'manim.cfg'
+      - 'catalog.json'
+      - 'scenes/lesson_gallery.py'
+      - 'scenes/reused_surfaces.py'
+      - 'scenes/cinematic_gallery.py'
+      - 'theory_studio/models.py'
+      - 'theory_studio/visuals.py'
+      - 'theory_studio/camera_plan.py'
+      - 'theory_studio/cinematics.py'
+      - 'theory_studio/cinema_style.py'
+      - 'theory_studio/cinema_models.py'
+      - 'theory_studio/motion.py'
   workflow_dispatch:
 jobs:
   test:

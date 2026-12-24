@@ -5,3 +5,6 @@ media/
 *.log
 .pytest_cache/
 .env
+
+shorts-artifacts/
+*.tmp

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project_id": "light-cone-causality",
+  "topic": "Why light cones limit which events can influence each other",
+  "scene_id": "light-cone-short",
+  "production_agent_id": "production-engineer",
+  "platforms": [
+    "youtube_shorts",
+    "facebook_reels"
+  ],
+  "source_commit": null,
+  "preview": null,
+  "final": null,
+  "owner_approval": null
+}
