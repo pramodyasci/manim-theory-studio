@@ -1,0 +1,62 @@
+{
+  "version": "0.1.0",
+  "engine": "manim==0.22.1",
+  "scenes": [
+    {
+      "id": "derivative",
+      "scene": "DerivativeConcept",
+      "topic": "calculus",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "matrix",
+      "scene": "MatrixConcept",
+      "topic": "linear algebra",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "fourier",
+      "scene": "FourierConcept",
+      "topic": "Fourier analysis",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "interference",
+      "scene": "InterferenceConcept",
+      "topic": "wave physics",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "relativity",
+      "scene": "RelativityConcept",
+      "topic": "special relativity",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "quantum",
+      "scene": "QuantumWellConcept",
+      "topic": "quantum mechanics",
+      "path": "scenes/lesson_gallery.py",
+      "source": "studio-original; uses Manim CE primitives"
+    },
+    {
+      "id": "saddle",
+      "scene": "ReusedSaddle",
+      "topic": "differential geometry",
+      "path": "scenes/reused_surfaces.py",
+      "source": "manim_extensions.three_d"
+    },
+    {
+      "id": "torus",
+      "scene": "ReusedTorus",
+      "topic": "topology and geometry",
+      "path": "scenes/reused_surfaces.py",
+      "source": "manim_extensions.three_d"
+    }
+  ]
+}

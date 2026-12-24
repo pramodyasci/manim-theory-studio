@@ -1,0 +1,5 @@
+# Engine and reusable upstream animation toolkit, pinned for reproducibility.
+manim==0.22.1
+manim_extensions==1.0.7
+# Scientific computation; Manim already depends on NumPy and SciPy.
+sympy>=1.13,<2

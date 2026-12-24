@@ -1,5 +1,55 @@
 # Manim Theory Studio
 
-A private, reuse-first mathematics and theoretical physics animation studio. Simplify communication, not mathematics.
+A private, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
-The foundation is being assembled on the `main` branch.
+## Version 0.1 — foundation
+
+- Manim Community Edition 0.22.1, installed as a pinned upstream dependency.
+- Manim Extensions 1.0.7, a real reusable animation package, installed alongside the engine. Its upstream 3D scene presets are wrapped directly in our examples.
+- Six original, parameterized concept demonstrations using the shared mathematical models and Manim CE's existing Mobjects, graphing, and animation primitives.
+- Two third-party 3D scene presets exposed through thin adapters.
+- Source register, numerical tests, render catalog and smoke-test workflow.
+
+This is not a fork or a copy of all upstream source code. Dependencies install the real upstream packages. The initial examples are silent; add only properly authorized narration/audio in a later production step.
+
+## Quick start (Ubuntu/Debian, Python 3.11–3.12)
+
+```bash
+sudo apt-get update
+sudo apt-get install -y build-essential pkg-config python3-dev python3-venv libcairo2-dev libpango1.0-dev ffmpeg texlive-latex-base texlive-latex-extra texlive-fonts-recommended dvisvgm
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m manim -ql --renderer=cairo scenes/lesson_gallery.py DerivativeConcept
+```
+
+Use a preview before a final 1080p/30 fps render:
+
+```bash
+python scripts/render.py derivative --preview
+python scripts/render.py derivative
+python scripts/render.py saddle --preview
+python scripts/render.py --list
+```
+
+For Windows, use the [Manim CE installation guide](https://docs.manim.community/en/stable/installation.html) and activate with `.venv\\Scripts\\Activate.ps1`. The same Python render commands apply. Cairo is our default renderer; no dedicated GPU is required for these scenes. 3D complexity can still be slow on CPU.
+
+## Library
+
+| ID | Scene | Concept |
+|---|---|---|
+| derivative | DerivativeConcept | Instantaneous slope as a limit of secants |
+| matrix | MatrixConcept | Plane transformation by a shear matrix |
+| fourier | FourierConcept | Partial sums for square-wave harmonics |
+| interference | InterferenceConcept | Standing wave from counterpropagating waves |
+| relativity | RelativityConcept | Minkowski light cone and boosted axes (c=1) |
+| quantum | QuantumWellConcept | Infinite-well normalized eigenstate probabilities |
+| saddle | ReusedSaddle | Existing Manim Extensions 3D saddle preset |
+| torus | ReusedTorus | Existing Manim Extensions 3D torus preset |
+
+The six original scenes are starter components, not complete published videos. Extending the library starts with searching upstream for existing components; see [AGENTS.md](AGENTS.md) and [sources/catalog.md](sources/catalog.md).
+
+## Verification
+
+Pure mathematical tests and compilation are run separately from rendering. Render CI is provided in `.github/workflows/smoke.yml`. Do not label a component render-verified until a real render and visual review pass. See [docs/verification.md](docs/verification.md).

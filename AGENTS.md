@@ -1,0 +1,24 @@
+# Master development guideline
+
+## Mission
+Make original, visually polished mathematics and physics concept explainers for a general science-literate audience. Keep equations, units, assumptions, signs, domain and limitations correct. Simplify communication, not mathematics. This project is separate from the engineering-video-studio repository.
+
+## Reuse-first rule (mandatory)
+1. Search Manim CE built-ins, official gallery and existing upstream reusable libraries before implementing a new component.
+2. Inspect the exact version, license and dependency constraints. Confirm commercial-use permission before importing/adapting code, and preserve upstream notices. Public GitHub visibility alone is not permission.
+3. Prefer a pinned dependency and a small adapter rather than vendor-copying an entire project. If an upstream module is copied, record the exact commit/path, copyright/license and modifications.
+4. Check compatibility in an isolated environment. Do not force incompatible packages into the base environment.
+5. Only build missing parts after documenting existing alternatives.
+6. Validate mathematics with numerical/symbolic tests, then render short previews, check visual clarity and actual timing. Verify no unintended freezes, overlap, cropping or misleading scaled axes. Record exact verification status; never claim a render not performed.
+7. Keep lessons original: use reusable primitives and scientific facts, not copies of existing videos, art, narration or music.
+
+## Scope and quality
+- Pure and applied mathematics, mathematical proofs, classical/theoretical physics, relativity, quantum, cosmology and statistical physics.
+- Reusable models are pure Python. Scenes compose parameterized mobjects and animations.
+- One clear idea per visual beat; show equations alongside meaningful changes in the geometry/graph.
+- High contrast, restrained palette, readable notation and explicit assumptions. Prefer continuous meaningful movement to artificial motion.
+- Default Cairo CPU rendering. Preview first. Avoid paid services and expensive renders unless explicitly approved.
+- Original videos may use licensed/authorized audio or narration; never fetch protected music or copy existing recordings.
+
+## Component acceptance
+Source/license recorded; numerical checks pass; import, smoke render and visual review recorded separately; inputs documented; example runnable; both render formats reviewed before claiming supported.
