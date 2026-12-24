@@ -4,6 +4,8 @@ A public, reuse-first animation production repository for mathematics and theore
 
 ## Version 0.6 — Visual production and scientific review
 
+- [Via Brevis reference-inspired visual playbook](docs/reference_style_playbook.md): design principles from 14 owner-provided samples, seven mathematical visualization recipes, Muse instructions and required actual-render checks (no reference media included).
+
 - Reusable fixed-frame HUD card replacement; redesigned light-cone comparison with early wavefront hook, stable comparison camera and direct event labels. Re-render and independent review required.
 - Scientific script validation, conservative scientific transcript comparison, Muse-provided word timestamps and animation bookmarks.
 - Subtitle export (animated ASS word/keyword highlights and plain SRT) without audio tooling.

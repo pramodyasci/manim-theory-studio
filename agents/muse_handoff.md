@@ -9,7 +9,7 @@ This is a handoff document, not a live Muse connection. Muse must have its own a
 ## Repository onboarding
 
 1. Open the owner's `pramodyasci/manim-theory-studio` repository. Read `README.md`, `AGENTS.md`, `SKILL.md`, `sources/catalog.md` and `docs/cinematic_direction.md`.
-2. Read `quality_standards/cinematic_review.md`, `agents/cinematic_director.md` and the science examiner's current instructions.
+2. Read `docs/reference_style_playbook.md`, `quality_standards/cinematic_review.md`, `agents/cinematic_director.md` and the science examiner's current instructions.
 3. Inspect existing catalogs, scenes, models, camera presets, animation helpers, render scripts and tests. Use what exists before writing replacements. Do not assume an upstream example is verified; check the source register and current test results.
 4. Install only the repository's required dependencies in an isolated environment, using its installation instructions. Default to its CPU/Cairo pipeline, avoiding paid services or unsupported GPU dependencies. Use CI or an authorized environment if native dependencies are unavailable locally.
 5. Reproduce the exact existing portrait sample using the current short-render script/catalog, check the generated MP4 and run the QA script at the matching profile. A successful render is not automatically a cinematic or scientific pass.
@@ -58,3 +58,7 @@ Start with [the production workflow](../docs/short_form_workflow.md) and [collab
 
 ## v0.6 visual-only production boundary
 Use [the script and subtitle workflow](../docs/script_subtitles.md) and the script validator/caption exporter. Muse exclusively creates or obtains authorized narration, music, and sound effects and assembles the final MP4 through its own authorized production process. The repo does not provide or require audio generation, transcription, analysis, mixing, models, or paid APIs. Supply measured clip-relative word timestamps when using ASS/SRT, and validate signs, decimals, operators and units against the spoken script. Provide the exact assembled MP4, its source revision, script, captions/timings and review materials to independent ChatGPT examiners. They can assess the completed video (including audio when present) but may not produce or publish unauthorized audio/video. Keep raw media private unless authorized for release.
+
+## Reference-inspired visual production (mandatory)
+
+Follow [the 14-reference visual playbook](../docs/reference_style_playbook.md) before every storyboard. Choose a recipe ID R1–R7, record a synchronized mathematical state plan, safe-area composition and motivated camera beats, then complete the reference-quality checklist on the actual preview and final MP4. The owner’s references are quality inspiration only: no copying their assets, exact layouts, branding or creative sequences. Do not claim the reference quality has been achieved until the independent reviews pass. Use the existing approved duration profiles; shorter experiments require explicit owner approval.

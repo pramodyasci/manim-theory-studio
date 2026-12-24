@@ -30,3 +30,8 @@
 - Original silent light-cone preview was evaluated by two examiners, not represented as a Muse submission.
 - Updated camera/label/HUD scene source requires a fresh CI preview and independent actual-video review; local compile and pure tests do not verify the rendered composition. No final video published.
 - Muse owns all audio work outside the repo. No optional audio models or audio production dependencies remain. Review the exact externally finished video, not its raw visual render.
+
+## Reference-inspired visual standard (v0.6 documentation update)
+- Sampled visual frames from all 14 owner references; reviewed metadata (portrait, 30 fps, approx. 8–26 s). Sound, complete frame-by-frame motion, scientific claims and engagement of the references were not independently evaluated.
+- Added a visual playbook, required Muse onboarding and storyboard/review checks. No new scene implementations, renders, paid dependencies or external media were added in this documentation update.
+- Existing 72 local tests pass. The style playbook itself is not evidence of a Muse-produced or reference-quality render. Independent reviewers must inspect a new, original exact final video before it can pass.

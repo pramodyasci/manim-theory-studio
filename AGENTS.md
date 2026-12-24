@@ -31,3 +31,6 @@ Read agents/collaboration_protocol.md, docs/short_form_workflow.md and both qual
 
 ## Visual script and caption workflow (v0.6)
 Use docs/script_subtitles.md, the script validator, native mathematical notation and caption exporter. Muse owns voice, music, sound effects, timing extraction and final assembly outside this repository. No audio-production packages, scripts or music-direction templates. For captions accept only actual timestamps supplied by Muse. Keep one readable HUD card per lane, use meaningful mathematical camera views, and preserve signs/operators/numbers in caption validation. Independent reviewers inspect the exact finished MP4; external audio, if present, is evaluated for intelligibility and rights, not produced here.
+
+## Owner reference-quality standard (mandatory)
+Read `docs/reference_style_playbook.md` before every concept storyboard. Select an original recipe R1–R7, document the shared mathematical state and semantic color mapping, compose at phone scale, and plan purposeful camera views. Apply the reference-quality checks in the exact preview/final cinematic review; report failures and reusable capability gaps. No copying the samples or uploading their media. This does not relax the scientific, technical or owner approval gates.

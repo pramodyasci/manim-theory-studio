@@ -35,3 +35,6 @@ The 3D surface adapters call the upstream package's existing SaddleSurfaceScene/
 | [FFmpeg/libass](https://ffmpeg.org/ffmpeg-filters.html) | System build licensing varies; no bundled binary | Existing technical video QA and caption rendering fixture only |
 
 Muse owns all external audio work. Removed active audio integrations and optional audio packages. No audio, third-party creative content, model weights or copied code included. 
+
+## Owner visual references (design study only)
+Fourteen owner-provided videos were visually sampled and distilled into general techniques in [the reference style playbook](../docs/reference_style_playbook.md). No external implementation, footage, design assets, recordings or dependencies were adopted from them. Their license and scientific claims have not been established; the supplied media are not included in this public repository. New implementations follow the adoption process above.
