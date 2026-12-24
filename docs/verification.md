@@ -22,8 +22,11 @@
 - Automated gates: require distinct reviewer identities, exact commit/video hash, independent reviews and explicit owner approval. 51/51 integrated local tests passed, including blocked stale hashes, mismatched dimensions and missing approvals. All Python files compiled successfully.
 - GitHub Actions vertical preview/QA is configured. Native Pango headers remain unavailable in the local preparation environment; do not claim vertical rendering until CI output verified. Full HD final, normal-speed mobile visual review and publication approval remain pending.
 
-## Version 0.5 — Script, audio and subtitles
-- All 67 local tests passed (51 existing + 16 new), plus Python compilation and example script validation. The core remains independent of Manim at validation/finishing time.
-- Executed FFmpeg 7.1.6 real MP4 smoke test: synthetic 270×480 portrait color plate, silent fixture stems, ASS rendering, sidechain mixing/loudness filter, output decoding, duration and stream checks, deliberate audio-free output. This checks filter operation only, not audible quality. The actual 540×960 highlighted-caption fixture at 0.2 s was inspected visually; readable turquoise highlight on the lower safe lane, not a complete scene review.
-- No original audio generated, no protected assets fetched, no voice/music quality claimed. Full-scene Manim plus authorized speech/music review remains pending. Local Manim imports unavailable; existing pinned render CI remains separate. Optional Faster Whisper/Librosa adapters are written, package release versions verified on PyPI, but optional packages and model weights were not installed or runtime-tested here. Voiceover/Stable-TS/WhisperX/Karaoke Subs/Pydub/FFmpeg Normalize are references or external interchange paths, not bundled integrations.
-- Scientific script source example is validated structurally; independent science/cinematic review and final approval pending. Do not infer actual reviewer agreement from a test pass.
+## Version 0.5 (historical)
+67 local tests passed during v0.5. GitHub Actions run 51582848279 rendered and technically verified the portrait light-cone preview. Both independent examiners reviewed actual sampled frames and identified critical caption overlap; see reviews/v05_light_cone_independent_audit.md. That preview is not approved for publication.
+
+## Version 0.6 — Visual-only scope and review-driven corrections
+- 72 local tests passed after removing the audio stack, including script/caption validation, scientific transcript regression tests, reusable HUD sequencing, actual libass caption fixture, scientific invariants and existing approval gate tests.
+- Original silent light-cone preview was evaluated by two examiners, not represented as a Muse submission.
+- Updated camera/label/HUD scene source requires a fresh CI preview and independent actual-video review; local compile and pure tests do not verify the rendered composition. No final video published.
+- Muse owns all audio work outside the repo. No optional audio models or audio production dependencies remain. Review the exact externally finished video, not its raw visual render.

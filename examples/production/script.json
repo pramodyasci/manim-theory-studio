@@ -5,15 +5,70 @@
   "takeaway": "For f(x)=x², the secant slope approaches 2x as the interval tends to zero.",
   "audience": "General science students familiar with coordinates",
   "topic_type": "transformation",
-  "mode": "narrated",
+  "mode": "spoken-script",
   "duration": 20,
   "claims": [
-    {"id":"slope","statement":"For f(x)=x² and h≠0, the secant slope is 2x+h.","source":"Direct algebra: ( (x+h)^2 - x^2 ) / h = 2x+h","assumptions":"Real x and real nonzero h.","limitations":"The difference quotient is undefined at h=0."},
-    {"id":"limit","statement":"The limit as h approaches zero equals 2x.","source":"Direct limit of 2x+h as h approaches zero.","assumptions":"Real x, differentiability of the polynomial.","limitations":"The limit exists for this polynomial; not every function is differentiable."}
+    {
+      "id": "slope",
+      "statement": "For f(x)=x² and h≠0, the secant slope is 2x+h.",
+      "source": "Direct algebra: ( (x+h)^2 - x^2 ) / h = 2x+h",
+      "assumptions": "Real x and real nonzero h.",
+      "limitations": "The difference quotient is undefined at h=0."
+    },
+    {
+      "id": "limit",
+      "statement": "The limit as h approaches zero equals 2x.",
+      "source": "Direct limit of 2x+h as h approaches zero.",
+      "assumptions": "Real x, differentiability of the polynomial.",
+      "limitations": "The limit exists for this polynomial; not every function is differentiable."
+    }
   ],
   "beats": [
-    {"role":"hook","start":0,"end":2,"claim_ids":["slope"],"visual":"Two points on a parabola with a moving secant.","camera":"Wide graph, keep lower lane clear.","motion":"Slide the second point along the graph.","narration":"Watch the slope.","caption_style":"word","caption_lane":"bottom"},
-    {"role":"development","start":2,"end":14,"claim_ids":["slope"],"visual":"Show the quotient, expand and cancel h without setting h=0.","camera":"Push in on equation while keeping the top lane empty.","motion":"Decrease |h| from both sides.","narration":"The second point approaches the first. The secant slope is two x plus h.","caption_style":"keyword","keywords":["secant","slope"],"caption_lane":"top"},
-    {"role":"conclusion","start":14,"end":20,"claim_ids":["limit"],"visual":"Show tangent and derivative 2x; distinguish limit from division by zero.","camera":"Return to the whole graph with lower lane clear.","motion":"Slide the tangent to a nearby x to show changing derivative.","narration":"The limit is two x.","caption_style":"plain","caption_lane":"bottom"}
+    {
+      "role": "hook",
+      "start": 0,
+      "end": 2,
+      "claim_ids": [
+        "slope"
+      ],
+      "visual": "Two points on a parabola with a moving secant.",
+      "camera": "Wide graph, keep lower lane clear.",
+      "motion": "Slide the second point along the graph.",
+      "narration": "Watch the slope.",
+      "caption_style": "word",
+      "caption_lane": "bottom"
+    },
+    {
+      "role": "development",
+      "start": 2,
+      "end": 14,
+      "claim_ids": [
+        "slope"
+      ],
+      "visual": "Show the quotient, expand and cancel h without setting h=0.",
+      "camera": "Push in on equation while keeping the top lane empty.",
+      "motion": "Decrease |h| from both sides.",
+      "narration": "The second point approaches the first. The secant slope is two x plus h.",
+      "caption_style": "keyword",
+      "keywords": [
+        "secant",
+        "slope"
+      ],
+      "caption_lane": "top"
+    },
+    {
+      "role": "conclusion",
+      "start": 14,
+      "end": 20,
+      "claim_ids": [
+        "limit"
+      ],
+      "visual": "Show tangent and derivative 2x; distinguish limit from division by zero.",
+      "camera": "Return to the whole graph with lower lane clear.",
+      "motion": "Slide the tangent to a nearby x to show changing derivative.",
+      "narration": "The limit is two x.",
+      "caption_style": "plain",
+      "caption_lane": "bottom"
+    }
   ]
 }

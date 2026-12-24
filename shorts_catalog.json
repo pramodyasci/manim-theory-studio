@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.6.0",
   "purpose": "Original vertical mathematics and theoretical physics explainers; visual-only previews with no music or external assets.",
   "scenes": [
     {
@@ -18,7 +18,8 @@
           "https://www.einstein-online.info/en/explandict/light-cone/"
         ]
       },
-      "review_status": "source-code and model tests pending render and independent visual review"
+      "review_status": "v0.5 actual preview failed readability; v0.6 revision pending independent render review",
+      "script_path": "projects/light-cone-causality/script.json"
     }
   ]
 }

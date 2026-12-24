@@ -6,7 +6,7 @@ The project focuses on original mathematics, physics and theoretical concepts fo
 - YouTube Shorts and Facebook Reels: native vertical 9:16.
 - Default duration 25–40 seconds; acceptance range 20–60 seconds. Longer topics can become sequenced episodes.
 - 1080×1920, 30 fps final; 540×960, 15 fps preview.
-- No paid service required by the code. Avoid external media: only repo code, declared dependencies, and original/licensed assets with provenance.
+- No paid service required by the code. Use repo visuals and only authorized assets. Muse handles all audio production and final assembly externally; the studio provides visuals, scripts and captions.
 - First 1–2 seconds: show an intriguing mathematical consequence or question with movement. Keep the explanation rigorous and visually motivated.
 - Use camera movement to teach: orbit to reveal depth/relationships; change elevation to reveal projections; push in to reveal a local detail; return wide for context.
 

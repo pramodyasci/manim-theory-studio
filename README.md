@@ -2,18 +2,17 @@
 
 A public, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
-## Version 0.5 — Scientific Scriptwriting, Audio & Intelligent Captions
+## Version 0.6 — Visual production and scientific review
 
-Includes the v0.4 scriptwriting foundation and v0.5 post-production workflow:
-- Structured agent-authored scientific script with a validated timeline, original visual hooks, claim ledger, meaningful camera/motion directions and audio-mode choices.
-- Exact-word animation bookmarks, optional isolated Faster Whisper CPU transcription and Librosa beat-analysis adapters, compatible WhisperX/Stable-TS JSON importer.
-- Readable ASS word and scientific-keyword highlights, plain captions, top/bottom portrait-safe lanes and SRT export; native Manim math labels remain separate.
-- Verified-source audio manifest with SHA-256, FFmpeg timed stem mixing, automatic voice/music ducking, loudness target and subtitle burning. No audio synthesis, bundled music, downloaded tracks or mandatory paid APIs.
-- [Script/audio/caption instructions](docs/script_audio_subtitles.md), [example script](examples/production/script.json) and updated [Muse handoff](agents/muse_handoff.md). Optional analysis dependencies not installed or runtime-tested here; core FFmpeg tested on silent fixtures.
-  
+- Reusable fixed-frame HUD card replacement; redesigned light-cone comparison with early wavefront hook, stable comparison camera and direct event labels. Re-render and independent review required.
+- Scientific script validation, conservative scientific transcript comparison, Muse-provided word timestamps and animation bookmarks.
+- Subtitle export (animated ASS word/keyword highlights and plain SRT) without audio tooling.
+- Muse owns voice, music, sound effects and final assembly externally. Removed the audio-analysis requirements, audio adapters, mixing CLI and sound-selection guidance from the active codebase.
+- [Script/caption instructions](docs/script_subtitles.md), [example script](examples/production/script.json), [actual v0.5 baseline audit](reviews/v05_light_cone_independent_audit.md) and [Muse handoff](agents/muse_handoff.md).
+
 ```bash
-python scripts/finish_short.py validate examples/production/script.json
-python scripts/finish_short.py --help
+python scripts/caption_short.py validate examples/production/script.json
+python scripts/caption_short.py --help
 python -m unittest discover -s tests -v
 ```
 
@@ -47,7 +46,7 @@ Five cinematic demonstration scenes with 3D orbit, elevation and reverse viewpoi
 - Two third-party 3D scene presets exposed through thin adapters.
 - Source register, numerical tests, render catalog and smoke-test workflow.
 
-This is not a fork or a copy of all upstream source code. Dependencies install the real upstream packages. The initial examples are silent; add only properly authorized narration/audio in a later production step.
+This is not a fork or a copy of all upstream source code. Dependencies install the real upstream packages. The initial visual examples do not include an audio track. Muse owns final assembly outside the repository.
 
 ## Quick start (Ubuntu/Debian, Python 3.11–3.12)
 

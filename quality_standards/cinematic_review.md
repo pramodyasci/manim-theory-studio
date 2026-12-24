@@ -68,5 +68,5 @@ The table gives a raw cinematic score out of 100. For the project’s combined q
 
 Retain a timestamped review (preview separately from final), file hash, repository revision, command and science review. Keep actual MP4/QA report and reviews aligned with one another.
 
-### Audio and caption checks (v0.5)
-When speech/audio is present, listen to the actual full MP4 at normal speed. Check voice intelligibility, appropriate quiet music under speech, fades/cue timing, loudness/true-peak measurement and lack of clipping; assess silence when intentional. Check caption timestamp and exact words against narration, high contrast, stable word groups, top/bottom platform-safe lanes and no collisions with mathematical labels/graphs in every shot. Reject unreadable or distracting captions, incorrect synchronization or unauthorized audio. Do not award an audio quality pass based only on a successful codec/filter run.
+### Caption and finished-video checks (v0.6)
+Never overlap old and new explanatory cards in the same screen lane. Check labels and equations during actual camera moves, not only settled screenshots. Keep speech subtitles separated from mathematical HUD text. Use measured Muse timestamps and inspect the exact final MP4 at normal speed and phone scale. Muse owns all audio production; if the delivered MP4 has sound, review intelligibility, sync, appropriateness and rights as part of finished-video quality. Do not claim quality from a silent preview.

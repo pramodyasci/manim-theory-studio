@@ -16,5 +16,5 @@ Mission: build original and visually excellent mathematics/theoretical physics s
 ## Outputs
 Storyboard, source diff and reusable modules; preview MP4; technical report; manifest; final MP4 and evidence after review; development notes explaining what Muse can reuse.
 
-## v0.5
-Use docs/script_audio_subtitles.md for structured scripts and approved audio modes, measured animation bookmarks, caption export and FFmpeg mix/burn. Use the exact final composed MP4 for all evidence records. Report missing assets or optional model dependencies; never substitute unapproved tracks or guessed timing.
+## v0.6
+Use docs/script_subtitles.md, native scene HUD components and scripts/caption_short.py. Muse owns all external audio production and final assembly; do not add audio dependencies or perform mixing. Use the exact finished MP4 (not the pre-assembly visual render) for evidence records.

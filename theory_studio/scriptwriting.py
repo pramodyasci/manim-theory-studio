@@ -1,17 +1,10 @@
 """Validate an agent-authored scientific script; never invent sources or speech timings."""
 from math import isfinite
 
-TOPICS = {
-    "relativity": "spacious cinematic atmosphere",
-    "quantum": "subtle mysterious atmosphere",
-    "geometry": "restrained elegant instrumental",
-    "cosmology": "expansive cinematic atmosphere",
-    "paradox": "gradual suspense and curiosity",
-    "financial-mathematics": "calm unobtrusive instrumental",
-    "transformation": "rhythmic, visually synchronized instrumental",
-    "other": "restrained neutral atmosphere",
-}
-MODES = {"silent", "narrated", "music-led", "narrated-music"}
+TOPICS = {"relativity", "quantum", "geometry", "cosmology", "paradox",
+          "financial-mathematics", "transformation", "other"}
+# Legacy silent/narrated aliases describe script content only, not the final mix.
+MODES = {"visual-only", "spoken-script", "silent", "narrated"}
 CAPTION_STYLES = {"none", "word", "keyword", "plain"}
 
 
@@ -69,8 +62,8 @@ def validate_script(plan):
         narration = beat.get("narration", "")
         if not isinstance(narration, str):
             raise ValueError("narration must be text")
-        if narration and plan["mode"] in {"silent", "music-led"}:
-            raise ValueError("voice is incompatible with silent/music-led mode")
+        if narration and plan["mode"] in {"silent", "visual-only"}:
+            raise ValueError("spoken text is incompatible with visual-only mode")
         if narration and len(narration.split()) * 60 / (stop-start) > 165:
             warnings.append(f"beat {i}: estimated speech exceeds 165 words/min; time actual narration")
         if beat["caption_style"] not in CAPTION_STYLES or beat["caption_lane"] not in {"top", "bottom"}:
@@ -84,7 +77,7 @@ def validate_script(plan):
         raise ValueError("timeline or claim coverage incomplete")
     if beats[0]["end"] > 2.5:
         warnings.append("hook should reveal the question in the first 1–2 seconds")
-    if plan["mode"] in {"narrated", "narrated-music"} and not any(b.get("narration") for b in beats):
-        raise ValueError("narrated mode requires narration")
-    return {"duration": duration, "music_direction": TOPICS[plan["topic_type"]],
+    if plan["mode"] in {"narrated", "spoken-script"} and not any(b.get("narration") for b in beats):
+        raise ValueError("spoken-script mode requires narration")
+    return {"duration": duration, "topic_type": plan["topic_type"],
             "warnings": warnings, "science_review_required": True}
