@@ -57,3 +57,6 @@ All blockers override the science and overall passing thresholds. A scientifical
 ## Stage evidence record
 
 Populate the project manifest review entry with `reviewer_role: science_examiner`, distinct `reviewer_id`, exact `source_commit` (Git commit SHA), `video_sha256` (actual MP4 hash), `decision` (`pass` only after stage checks pass, otherwise `pending` or `changes_required`), `score` (0–30 after all evidence is assessed; null if pending), `critical_findings` (unresolved count), `actual_video_reviewed` (true only after full current-stage video inspection), and `report` (path to the completed science review). The gate does not accept source hashes or a preview hash in place of the exact final render hash. A source/model pass is not a preview or final gate pass. Never approve your own production work.
+
+### Spoken and captioned science (v0.5)
+Check the exact final narration, captions and animations against the claim ledger. Confirm notation, spoken units, assumptions, scientific pronunciations, negative signs, limits and intervals. Reject materially incorrect transcriptions and misleading visual/speech contradictions. For silent lessons, confirm the visuals alone support the claim.

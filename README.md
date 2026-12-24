@@ -2,6 +2,21 @@
 
 A public, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
+## Version 0.5 — Scientific Scriptwriting, Audio & Intelligent Captions
+
+Includes the v0.4 scriptwriting foundation and v0.5 post-production workflow:
+- Structured agent-authored scientific script with a validated timeline, original visual hooks, claim ledger, meaningful camera/motion directions and audio-mode choices.
+- Exact-word animation bookmarks, optional isolated Faster Whisper CPU transcription and Librosa beat-analysis adapters, compatible WhisperX/Stable-TS JSON importer.
+- Readable ASS word and scientific-keyword highlights, plain captions, top/bottom portrait-safe lanes and SRT export; native Manim math labels remain separate.
+- Verified-source audio manifest with SHA-256, FFmpeg timed stem mixing, automatic voice/music ducking, loudness target and subtitle burning. No audio synthesis, bundled music, downloaded tracks or mandatory paid APIs.
+- [Script/audio/caption instructions](docs/script_audio_subtitles.md), [example script](examples/production/script.json) and updated [Muse handoff](agents/muse_handoff.md). Optional analysis dependencies not installed or runtime-tested here; core FFmpeg tested on silent fixtures.
+  
+```bash
+python scripts/finish_short.py validate examples/production/script.json
+python scripts/finish_short.py --help
+python -m unittest discover -s tests -v
+```
+
 ## Version 0.3 — Three-agent vertical short-video workflow
 
 - Native 9:16 portrait production: 540×960 / 15 fps previews and 1080×1920 / 30 fps final renders. No cropped landscape videos.

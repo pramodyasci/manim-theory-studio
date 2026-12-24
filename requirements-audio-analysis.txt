@@ -1,0 +1,4 @@
+# Optional isolated environment. Release versions verified on PyPI; runtime not verified here.
+# No TTS or music generation dependencies. Provide authorized local model files for transcription.
+faster-whisper==1.2.1
+librosa==0.11.0

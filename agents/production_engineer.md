@@ -15,3 +15,6 @@ Mission: build original and visually excellent mathematics/theoretical physics s
 
 ## Outputs
 Storyboard, source diff and reusable modules; preview MP4; technical report; manifest; final MP4 and evidence after review; development notes explaining what Muse can reuse.
+
+## v0.5
+Use docs/script_audio_subtitles.md for structured scripts and approved audio modes, measured animation bookmarks, caption export and FFmpeg mix/burn. Use the exact final composed MP4 for all evidence records. Report missing assets or optional model dependencies; never substitute unapproved tracks or guessed timing.
