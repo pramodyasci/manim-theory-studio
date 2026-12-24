@@ -22,3 +22,6 @@ Make original, visually polished mathematics and physics concept explainers for 
 
 ## Component acceptance
 Source/license recorded; numerical checks pass; import, smoke render and visual review recorded separately; inputs documented; example runnable; both render formats reviewed before claiming supported.
+
+## Cinematic production requirement
+Use the camera and animation library in `theory_studio/cinematics.py`, `camera_plan.py`, `motion.py` and `cinema_style.py`. Prefer a motivated wide-to-detail or side-to-overhead progression; show 3D relationships with multiple views, not arbitrary rotations. Keep labels screen-fixed when using 3D camera moves, maintain safe margins, and use restrained colors. Do not sacrifice mathematical accuracy for visual effects. Avoid long frozen endings; finish with meaningful movement and a clear conclusion. Review the complete scene at both preview and intended final resolution. See `docs/cinematic_direction.md`.

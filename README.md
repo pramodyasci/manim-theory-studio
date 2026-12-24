@@ -2,6 +2,10 @@
 
 A private, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
+## Version 0.2 — cinematic theory studio
+
+Five cinematic demonstration scenes with 3D orbit, elevation and reverse viewpoints, push-in and pull-back framing, screen-fixed captions, staggered reveals, controllable surfaces and moving spatial slices. The 2D camera zooms onto calculus details. See [cinematic direction](docs/cinematic_direction.md) for the reusable camera and motion components.
+
 ## Version 0.1 — foundation
 
 - Manim Community Edition 0.22.1, installed as a pinned upstream dependency.
@@ -30,6 +34,8 @@ Use a preview before a final 1080p/30 fps render:
 python scripts/render.py derivative --preview
 python scripts/render.py derivative
 python scripts/render.py saddle --preview
+python scripts/render.py cinematic-bloch --preview
+python scripts/render.py cinematic-cone
 python scripts/render.py --list
 ```
 
@@ -47,8 +53,13 @@ For Windows, use the [Manim CE installation guide](https://docs.manim.community/
 | quantum | QuantumWellConcept | Infinite-well normalized eigenstate probabilities |
 | saddle | ReusedSaddle | Existing Manim Extensions 3D saddle preset |
 | torus | ReusedTorus | Existing Manim Extensions 3D torus preset |
+| cinematic-saddle | CinematicSaddle | differential geometry with cinematic camera choreography |
+| cinematic-bloch | CinematicBlochSphere | quantum mechanics with cinematic camera choreography |
+| cinematic-wave | CinematicWaveSlice | wave superposition with cinematic camera choreography |
+| cinematic-cone | CinematicLightCone | special relativity with cinematic camera choreography |
+| cinematic-derivative | CinematicDerivative | calculus with cinematic camera choreography |
 
-The six original scenes are starter components, not complete published videos. Extending the library starts with searching upstream for existing components; see [AGENTS.md](AGENTS.md) and [sources/catalog.md](sources/catalog.md).
+The original scenes are starter components, not complete published videos. Extending the library starts with searching upstream for existing components; see [AGENTS.md](AGENTS.md) and [sources/catalog.md](sources/catalog.md).
 
 ## Verification
 

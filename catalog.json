@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "engine": "manim==0.22.1",
   "scenes": [
     {
@@ -57,6 +57,41 @@
       "topic": "topology and geometry",
       "path": "scenes/reused_surfaces.py",
       "source": "manim_extensions.three_d"
+    },
+    {
+      "id": "cinematic-saddle",
+      "scene": "CinematicSaddle",
+      "topic": "differential geometry",
+      "path": "scenes/cinematic_gallery.py",
+      "source": "studio-original choreography using Manim CE camera and animation APIs"
+    },
+    {
+      "id": "cinematic-bloch",
+      "scene": "CinematicBlochSphere",
+      "topic": "quantum mechanics",
+      "path": "scenes/cinematic_gallery.py",
+      "source": "studio-original choreography using Manim CE camera and animation APIs"
+    },
+    {
+      "id": "cinematic-wave",
+      "scene": "CinematicWaveSlice",
+      "topic": "wave superposition",
+      "path": "scenes/cinematic_gallery.py",
+      "source": "studio-original choreography using Manim CE camera and animation APIs"
+    },
+    {
+      "id": "cinematic-cone",
+      "scene": "CinematicLightCone",
+      "topic": "special relativity",
+      "path": "scenes/cinematic_gallery.py",
+      "source": "studio-original choreography using Manim CE camera and animation APIs"
+    },
+    {
+      "id": "cinematic-derivative",
+      "scene": "CinematicDerivative",
+      "topic": "calculus",
+      "path": "scenes/cinematic_gallery.py",
+      "source": "studio-original choreography using Manim CE camera and animation APIs"
     }
   ]
 }

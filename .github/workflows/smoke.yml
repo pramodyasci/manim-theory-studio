@@ -6,7 +6,7 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,10 +22,12 @@ jobs:
       - run: python -m compileall -q theory_studio scenes scripts tests
       - name: Render every starter component
         run: |
-          set -e
-          for id in derivative matrix fourier interference relativity quantum saddle torus; do
-            python scripts/render.py "$id" --preview
+          status=0
+          for id in derivative matrix fourier interference relativity quantum saddle torus cinematic-saddle cinematic-bloch cinematic-wave cinematic-cone cinematic-derivative; do
+            echo "Rendering $id"
+            python scripts/render.py "$id" --preview || status=1
           done
+          exit "$status"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
