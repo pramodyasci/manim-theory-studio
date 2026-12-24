@@ -9,5 +9,4 @@ media/
 shorts-artifacts/
 *.tmp
 
-.audio-venv/
 private/

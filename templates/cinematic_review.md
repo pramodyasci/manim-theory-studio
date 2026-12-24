@@ -42,6 +42,22 @@ Replace the illustrative row with observed defects (or state no defects detected
 - [ ] Technical target profile passes.
 - [ ] Scientific examiner approves the same version (reference signed report).
 
+## Reference-inspired visual quality (required)
+- Recipe ID (R1–R7):
+- Playbook: [Reference-inspired visual standard](../docs/reference_style_playbook.md)
+
+| Check | Pass/fail/N/A | Timestamp / actual evidence and correction |
+|---|---|---|
+| Focal hook within 2 s and earned payoff | | |
+| Mathematically linked state, formula, geometry and values | | |
+| Stable semantic colors/labels, phone-readable hierarchy and safe-area layout | | |
+| Camera view changes motivated by the concept, no distortion or occlusion | | |
+| Purposeful continuous motion, intentional reading holds only | | |
+| Matching paired-view domain, scale and timing (when relevant) | | |
+| Original visual design and authorized assets | | |
+
+Explain N/A items. Classify issues as scene-production decisions or reusable repository gaps. Critical issues block approval; do not award extra points beyond the existing scoring standard.
+
 ## Verdict
 
 - `CINEMATIC_PASS` / `CHANGES_REQUIRED` / `NOT_REVIEWED`

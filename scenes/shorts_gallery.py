@@ -5,8 +5,6 @@ moves around a fixed spacetime diagram; its orbit is not a Lorentz boost.
 Render with scripts/render_short.py to select a 9:16 logical and pixel canvas.
 """
 from math import pi
-
-import numpy as np
 from manim import (
     Create, FadeIn, FadeOut, MathTex, Text, VGroup, Dot3D, Line, DashedLine,
     ParametricFunction, Surface, ThreeDAxes, ValueTracker, always_redraw,
@@ -18,6 +16,7 @@ from theory_studio.cinema_models import light_cone_point
 from theory_studio.cinema_style import BACKGROUND, INK, MUTED, CYAN, GOLD, MAGENTA, GRID, hud
 from theory_studio.cinematics import CinematicThreeDScene
 from theory_studio.motion import layered_reveal
+from theory_studio.hud import replace_fixed_hud
 from theory_studio.shorts import PortraitSafeZone
 
 TIMELIKE = "#8AEDB9"
@@ -52,7 +51,7 @@ def caption_card(safe, title, subtitle, formula=None, color=INK):
     for line in subtitle.split("\n"):
         lines.append(Text(line, color=MUTED, font_size=23))
     group = VGroup(*lines).arrange(DOWN, buff=0.09)
-    return fit_card(group, safe, "bottom", 1.1)
+    return fit_card(group, safe, "bottom", 1.0)
 
 
 def heading_card(safe):
@@ -61,7 +60,12 @@ def heading_card(safe):
         card_line("What can an", size=41),
         card_line("event reach?", size=41),
     ).arrange(DOWN, buff=0.10)
-    return fit_card(group, safe, "top", 1.05)
+    return fit_card(group, safe, "top", 0.92)
+
+
+def topic_card(safe):
+    return fit_card(Text("LIGHT CONES  /  SPECIAL RELATIVITY", color=CYAN, font_size=19),
+                    safe, "top", 0.34)
 
 
 class LightConeShort(CinematicThreeDScene):
@@ -93,7 +97,6 @@ class LightConeShort(CinematicThreeDScene):
         xlab = MathTex("x", color=MUTED, font_size=24).move_to(axes.c2p(2.35, 0, 0))
         ylab = MathTex("y", color=MUTED, font_size=24).move_to(axes.c2p(0, 2.35, 0))
         tlab = MathTex("ct", color=INK, font_size=26).move_to(axes.c2p(0, 0, 2.35))
-        labels = VGroup(xlab, ylab, tlab)
 
         def cone(direction, color, opacity):
             return Surface(
@@ -122,62 +125,56 @@ class LightConeShort(CinematicThreeDScene):
 
         # Keep context centered above caption area. Camera sights are selected
         # to expose the same-time circle and then the spacetime separation.
-        center = (0.16, 0.0, -0.17)
-        self.begin_shot(Shot3D("origin", 74, -70, 0.76, center=center))
+        center = (0.10, 0.0, -0.45)
+        self.begin_shot(Shot3D("origin", 74, -70, 0.69, center=center))
 
         top = heading_card(safe)
-        card = caption_card(safe, "One event", "Flat spacetime: x, y and ct.\nOne spatial axis omitted.", "c=1", GOLD)
+        card = caption_card(safe, "One event", "Flat spacetime: two space axes.\nTime axis is ct, with c=1.", "ct=c t", GOLD)
         hud(self, top, card)
-        self.add(origin_dot)
+        self.add(axes, origin_dot)
         self.add_fixed_orientation_mobjects(xlab, ylab, tlab)
-        # Fixed orientation registration adds labels, so the first shot can
-        # reveal them and the axes together without a rotated text plane.
+        # Show a meaningful change immediately: the ring is the wavefront
+        # at a later ct slice, not a material object in three-space.
+        tau = ValueTracker(0.16)
+        live_ring = always_redraw(lambda: ring(tau.get_value(), +1, CYAN, 3.6))
+        self.add(live_ring)
         self.glide_to(
-            Shot3D("context", 70, -47, 0.88, center=center), 3.7,
-            [Create(axes), FadeIn(labels)],
+            Shot3D("context", 70, -47, 0.74, center=center), 2.0,
+            [tau.animate.set_value(0.65)],
         )
+        replace_fixed_hud(self, top, topic_card(safe))
 
         def exchange(next_card):
-            """Register screen-fixed text before the crossfade."""
+            """Cut to one clear card; camera motion continues independently."""
             nonlocal card
-            old = card
-            card = next_card
-            hud(self, card)
-            return old, [FadeOut(old), FadeIn(card)]
-
-        def finish_exchange(old):
-            self.remove_fixed_in_frame_mobjects(old)
+            card = replace_fixed_hud(self, card, next_card)
 
         # BEAT 2 ─ Light emitted from the origin traces a future boundary.
         # Moving ring is a changing time slice, not a physical orbit or an
         # expanding material surface in three-space.
-        tau = ValueTracker(0.10)
-        live_ring = always_redraw(lambda: ring(tau.get_value(), +1, CYAN, 3.6))
-        old, swap = exchange(caption_card(
+        exchange(caption_card(
             safe, "Light sets the edge", "A slice at one time:\nlight has reached radius r.",
             r"r=ct", CYAN,
         ))
-        self.add(live_ring)
         self.glide_to(
-            Shot3D("reveal-light", 66, -29, 0.89, center=center), 5.0,
-            [FadeIn(future), layered_reveal(*generators), tau.animate.set_value(1.9), *swap],
+            Shot3D("reveal-light", 66, -29, 0.76, center=center), 5.0,
+            [FadeIn(future), layered_reveal(*generators), tau.animate.set_value(1.9)],
         )
-        finish_exchange(old)
         self.remove(live_ring)
         self.add(rim_future)
 
         # BEAT 3 ─ Distinguish past influence from future influence.
-        old, swap = exchange(caption_card(
+        exchange(caption_card(
             safe, "Two cones", "Future: reachable from here.\nPast: can reach this event.",
             r"(ct)^2=r^2", CYAN,
         ))
         self.glide_to(
-            Shot3D("past-and-future", 77, 8, 0.86, center=center), 4.3,
-            [FadeIn(past), Create(rim_past), *swap],
+            Shot3D("past-and-future", 77, 8, 0.70, center=center), 4.3,
+            [FadeIn(past), Create(rim_past)],
         )
-        finish_exchange(old)
 
-        # BEAT 4 ─ At one fixed time all three events can be compared with
+        # BEAT 4 ─ Remove the earlier past and outer-rim context so only the
+        # chosen light-speed boundary is emphasized. At one fixed time, compare
         # the same ring. r_A=.5, r_B=1.5, r_C=2; common ct=1.5.
         # A and B are reachable through sublight/light paths in flat spacetime.
         # C is spacelike from the origin; no path to it is drawn.
@@ -196,15 +193,15 @@ class LightConeShort(CinematicThreeDScene):
             )
             for t in (-1.5, -0.5, 0.5, 1.5)
         ])
-        old, swap = exchange(caption_card(
+        exchange(caption_card(
             safe, "Same later time", "The blue ring is the\nlight-speed limit.",
-            r"r=\sqrt{x^2+y^2}", INK,
+            r"ct=1.5,\quad r=\sqrt{x^2+y^2}", INK,
         ))
         self.glide_to(
-            Shot3D("section", 39, 36, 0.88, center=center), 4.1,
-            [FadeIn(slice_grid), Create(boundary), *swap],
+            Shot3D("section", 39, 36, 0.75, center=center), 4.1,
+            [FadeOut(past), FadeOut(rim_past), FadeOut(rim_future), FadeOut(generators),
+             FadeIn(slice_grid), Create(boundary)],
         )
-        finish_exchange(old)
 
         p_inside = axes.c2p(0.4, 0.3, slice_ct)
         p_boundary = axes.c2p(1.2, 0.9, slice_ct)
@@ -212,52 +209,55 @@ class LightConeShort(CinematicThreeDScene):
         inside = Dot3D(p_inside, radius=0.087, color=TIMELIKE, resolution=(4, 8))
         light = Dot3D(p_boundary, radius=0.085, color=GOLD, resolution=(4, 8))
         outside = Dot3D(p_outside, radius=0.095, color=SPACELIKE, resolution=(4, 8))
+        # Non-color identifiers distinguish the events at a common ct.
+        # They remain readable as labels while the camera moves.
+        label_a = MathTex("A", color=INK, font_size=32).move_to(axes.c2p(0.52, 0.39, 1.67))
+        label_b = MathTex("B", color=INK, font_size=32).move_to(axes.c2p(1.36, 1.02, 1.67))
+        label_c = MathTex("C", color=INK, font_size=32).move_to(axes.c2p(-1.76, -1.32, 1.67))
         slow_path = Line(origin, p_inside, color=TIMELIKE, stroke_width=4.0)
         light_path = Line(origin, p_boundary, color=GOLD, stroke_width=4.0)
 
         # BEAT 5 ─ Timelike path.
-        old, swap = exchange(caption_card(
-            safe, "Inside the cone", "A slower-than-light signal\ncould reach this event.",
-            r"r<ct", TIMELIKE,
+        exchange(caption_card(
+            safe, "A: inside", "A slower-than-light signal\ncould reach this event.",
+            r"r_A=0.5<ct", TIMELIKE,
         ))
+        self.add_fixed_orientation_mobjects(label_a)
         self.glide_to(
-            Shot3D("inside", 65, 22, 0.95, center=center), 3.6,
-            [Create(slow_path), FadeIn(inside), *swap],
+            Shot3D("inside", 39, 36, 0.75, center=center), 3.6,
+            [Create(slow_path), FadeIn(inside), FadeIn(label_a)],
         )
-        finish_exchange(old)
 
         # BEAT 6 ─ Null path.
-        old, swap = exchange(caption_card(
-            safe, "Edge: light speed", "A light signal could\ntravel to this event.",
-            "r=ct", GOLD,
+        exchange(caption_card(
+            safe, "B: light-speed edge", "A light signal could\nreach this event.",
+            "r_B=1.5=ct", GOLD,
         ))
+        self.add_fixed_orientation_mobjects(label_b)
         self.glide_to(
-            Shot3D("null", 66, 64, 0.95, center=center), 3.0,
-            [Create(light_path), FadeIn(light), *swap],
+            Shot3D("null", 39, 36, 0.75, center=center), 3.0,
+            [Create(light_path), FadeIn(light), FadeIn(label_b)],
         )
-        finish_exchange(old)
 
         # BEAT 7 ─ Spacelike separation. Intentionally no connecting line:
         # drawing it as a trajectory would falsely imply physical propagation.
-        old, swap = exchange(caption_card(
-            safe, "Outside: unreachable", "No signal from the origin\nat or below light speed.",
-            "r>ct", SPACELIKE,
+        exchange(caption_card(
+            safe, "C: outside", "No light-speed or slower\nsignal could reach it.",
+            "r_C=2>ct", SPACELIKE,
         ))
+        self.add_fixed_orientation_mobjects(label_c)
         self.glide_to(
-            Shot3D("outside", 43, 100, 0.90, center=center), 4.0,
-            [FadeIn(outside), *swap],
+            Shot3D("outside", 39, 36, 0.75, center=center), 4.0,
+            [FadeIn(outside), FadeIn(label_c)],
         )
-        finish_exchange(old)
 
         # BEAT 8 ─ A wide final view reinforces all three cases. The caption
         # is concise, the camera continues its final reveal, and there is no
-        # static end-card wait.  Titles remain screen-fixed during the orbit.
-        old, swap = exchange(caption_card(
-            safe, "Causal reach", "Inside and edge: possible.\nOutside: no causal signal.",
+        # static end-card wait.  The topic and conclusion remain fixed during the orbit.
+        exchange(caption_card(
+            safe, "Causal reach", "A, B: reachable from origin.\nC: no causal path.",
             r"I=(ct)^2-r^2", INK,
         ))
         self.glide_to(
-            Shot3D("payoff", 69, 126, 0.87, center=center), 4.3,
-            swap,
+            Shot3D("payoff", 69, 126, 0.71, center=center), 6.0,
         )
-        finish_exchange(old)

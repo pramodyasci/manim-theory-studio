@@ -10,7 +10,6 @@ on:
       - 'tests/**'
       - 'projects/**'
       - 'examples/**'
-      - 'requirements-audio-analysis.txt'
       - 'requirements.txt'
       - '.github/workflows/shorts-smoke.yml'
   pull_request:
@@ -23,7 +22,6 @@ on:
       - 'tests/**'
       - 'projects/**'
       - 'examples/**'
-      - 'requirements-audio-analysis.txt'
       - 'requirements.txt'
       - '.github/workflows/shorts-smoke.yml'
   workflow_dispatch:

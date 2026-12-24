@@ -27,6 +27,29 @@ def parse_words(rows, duration):
         last = end
     return words
 
+def scientific_transcript_tokens(text):
+    """Conservative transcript comparison, not a mathematical equivalence test.
+
+    Keep token boundaries, numbers, signs, mathematical punctuation, exponents,
+    and case-sensitive short symbols. Only normalize obvious prose words and
+    typographic variants. Write formulas/units as spoken words in narration;
+    ambiguous transcription differences must be corrected and reviewed, not
+    silently accepted. NFC preserves superscripts (unlike NFKC).
+    """
+    text = unicodedata.normalize("NFC", text).replace("−", "-").replace("’", "'")
+    normalized = []
+    for token in text.split():
+        # Ordinary prose, excluding short symbols, mixed case, all-caps units
+        # or acronyms, and tokens containing mathematical syntax. In particular
+        # never remove an exclamation mark that could mean factorial.
+        match = re.fullmatch(r"([A-Za-z]{3,}(?:'[A-Za-z]+)?)[.,?;:]?", token)
+        if match:
+            word = match.group(1)
+            if word.islower() or (word[0].isupper() and word[1:].islower()):
+                token = word.lower()
+        normalized.append(token)
+    return tuple(normalized)
+
 def groups(plan, words):
     """Group actual timestamps within each spoken beat, never across a camera cut."""
     validate_script(plan)
@@ -41,8 +64,7 @@ def groups(plan, words):
         if beat.get("narration") and not inside:
             raise ValueError("missing actual timestamps for narrated beat")
         if beat.get("narration"):
-            norm = lambda s: re.sub(r"[^\w]+", "", s.casefold())
-            if norm(" ".join(w.text for w in inside)) != norm(beat["narration"]):
+            if scientific_transcript_tokens(" ".join(w.text for w in inside)) != scientific_transcript_tokens(beat["narration"]):
                 raise ValueError("timestamp transcript differs from approved script; correct and review")
         if beat["caption_style"] == "none":
             continue
@@ -114,3 +136,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     return header+"\n".join(ass)+"\n", "\n".join(srt)
 
 # Visual equation labels and anchored labels belong in the Manim scene, not speech subtitles.
+
+def animation_bookmarks(words, anchors, duration):
+    """Map named semantic cues to measured clip-relative word starts supplied by Muse."""
+    parsed = parse_words(words, duration)
+    result = {}
+    for name, index in anchors.items():
+        if not isinstance(name, str) or not name.strip() or type(index) is not int or not 0 <= index < len(parsed):
+            raise ValueError("invalid animation bookmark")
+        result[name] = parsed[index].start
+    return result

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "curve-knot-2-3",
+    "title": "Trefoil",
+    "family": "Space curves and constructions",
+    "formula": "r=1.55+0.58cos(3t); (r cos(2t),r sin(2t),0.58sin(3t))",
+    "note": "The tube centerline winds around the torus in two directions."
+  },
+  {
+    "id": "curve-knot-2-5",
+    "title": "Cinquefoil",
+    "family": "Space curves and constructions",
+    "formula": "r=1.55+0.58cos(5t); (r cos(2t),r sin(2t),0.58sin(5t))",
+    "note": "The tube centerline winds around the torus in two directions."
+  },
+  {
+    "id": "curve-knot-3-4",
+    "title": "Three-four torus knot",
+    "family": "Space curves and constructions",
+    "formula": "r=1.55+0.58cos(4t); (r cos(3t),r sin(3t),0.58sin(4t))",
+    "note": "The tube centerline winds around the torus in two directions."
+  },
+  {
+    "id": "curve-knot-4-5",
+    "title": "Four-five torus knot",
+    "family": "Space curves and constructions",
+    "formula": "r=1.55+0.58cos(5t); (r cos(4t),r sin(4t),0.58sin(5t))",
+    "note": "The tube centerline winds around the torus in two directions."
+  },
+  {
+    "id": "curve-figure-eight",
+    "title": "Figure-eight knot",
+    "family": "Space curves and constructions",
+    "formula": "r=2+cos(2t); (r cos(3t),r sin(3t),sin(4t))",
+    "note": "Depth separates the crossings in a planar view."
+  },
+  {
+    "id": "curve-hopf-link",
+    "title": "Hopf link",
+    "family": "Space curves and constructions",
+    "formula": "C1=(cos t,sin t,0), C2=(1+cos t,0,sin t)",
+    "note": "Two separate closed curves have absolute linking number one."
+  },
+  {
+    "id": "curve-solomon-link",
+    "title": "Solomon link",
+    "family": "Space curves and constructions",
+    "formula": "Two (1,2) torus curves with meridional phases 0 and π",
+    "note": "Each component is unknotted; their absolute linking number is two."
+  },
+  {
+    "id": "curve-viviani",
+    "title": "Viviani intersection",
+    "family": "Space curves and constructions",
+    "formula": "(1+cos t,sin t,2sin(t/2))",
+    "note": "The centerline satisfies x²+y²+z²=4 and (x−1)²+y²=1; its double point is genuine."
+  },
+  {
+    "id": "curve-spherical-spiral",
+    "title": "Spherical spiral",
+    "family": "Space curves and constructions",
+    "formula": "(sin t cos(9t),sin t sin(9t),cos t)",
+    "note": "All centerline points have radius one."
+  },
+  {
+    "id": "curve-conical-helix",
+    "title": "Conical helix",
+    "family": "Space curves and constructions",
+    "formula": "r=0.22+0.08t; (r cos t,r sin t,0.13t−1.2)",
+    "note": "The radius increases linearly with height."
+  },
+  {
+    "id": "curve-hyperboloidal-spiral",
+    "title": "Hyperboloidal spiral",
+    "family": "Space curves and constructions",
+    "formula": "(cosh(s) cos(7s),cosh(s) sin(7s),sinh(s))",
+    "note": "Satisfies x²+y²−z²=1."
+  },
+  {
+    "id": "curve-twisted-cubic",
+    "title": "Twisted cubic",
+    "family": "Space curves and constructions",
+    "formula": "(t,t²,t³)",
+    "note": "The polynomial curve is nonplanar."
+  },
+  {
+    "id": "curve-quartic-lift",
+    "title": "Quartic moment curve projection",
+    "family": "Space curves and constructions",
+    "formula": "(t,t³,t⁴)",
+    "note": "Three coordinate functions of the degree-four moment curve."
+  },
+  {
+    "id": "curve-harmonics-2-3-5",
+    "title": "Spatial harmonic 2:3:5",
+    "family": "Space curves and constructions",
+    "formula": "(sin(2t+0.29),sin(3t+0.73),sin(5t))",
+    "note": "Coordinate frequencies are integer multiples of the same base frequency."
+  },
+  {
+    "id": "curve-harmonics-1-3-4",
+    "title": "Spatial harmonic 1:3:4",
+    "family": "Space curves and constructions",
+    "formula": "(sin(1t+0.29),sin(3t+0.73),sin(4t))",
+    "note": "Coordinate frequencies are integer multiples of the same base frequency."
+  },
+  {
+    "id": "curve-harmonics-3-4-7",
+    "title": "Spatial harmonic 3:4:7",
+    "family": "Space curves and constructions",
+    "formula": "(sin(3t+0.29),sin(4t+0.73),sin(7t))",
+    "note": "Coordinate frequencies are integer multiples of the same base frequency."
+  },
+  {
+    "id": "curve-helix-projections",
+    "title": "Helix and its two projections",
+    "family": "Space curves and constructions",
+    "formula": "C=(t,cos t,sin t); shadows on z=−1.45 and y=−1.45, axial scale 0.35",
+    "note": "Fixing one coordinate projects each point orthogonally onto the indicated plane."
+  },
+  {
+    "id": "curve-circular-polarizations",
+    "title": "Opposite helical polarizations",
+    "family": "Space curves and constructions",
+    "formula": "(0.28t,cos t−1.4,sin t) and (0.28t,cos t+1.4,−sin t)",
+    "note": "Side-by-side spatial snapshots with opposite azimuthal winding along the common axis."
+  },
+  {
+    "id": "curve-helical-ribbon",
+    "title": "Ruled helical ribbon",
+    "family": "Space curves and constructions",
+    "formula": "(r cos t,r sin t,0.19t); 0.58≤r≤1.32",
+    "note": "The two boundaries have the same pitch and different radii."
+  },
+  {
+    "id": "curve-tangent-developable",
+    "title": "Helical tangent developable",
+    "family": "Space curves and constructions",
+    "formula": "X(t,s)=c(t)+s c′(t); c=(cos t,sin t,0.25t)",
+    "note": "One-sided patch; the helix is the singular edge of this parametrization."
+  },
+  {
+    "id": "curve-helical-screw-lines",
+    "title": "Helical screw trajectories",
+    "family": "Space curves and constructions",
+    "formula": "(r cos t,r sin t,0.18t), r∈{0.55,1,1.45}",
+    "note": "Three initial radii under the same screw displacement."
+  },
+  {
+    "id": "curve-spherical-orthoframe",
+    "title": "Orthogonal great circles",
+    "family": "Space curves and constructions",
+    "formula": "Coordinate-plane intersections with x²+y²+z²=1",
+    "note": "A great circle cuts the sphere through its center."
+  },
+  {
+    "id": "curve-stereographic-lift",
+    "title": "Stereographic circle lift",
+    "family": "Space curves and constructions",
+    "formula": "(X,Y) ↦ (2X,2Y,X²+Y²−1)/(1+X²+Y²)",
+    "note": "Gold is the planar source at z=0; cyan is the inverse stereographic image."
+  },
+  {
+    "id": "curve-seam",
+    "title": "Spherical wavy seam",
+    "family": "Space curves and constructions",
+    "formula": "latitude=0.55sin(2t), longitude=t",
+    "note": "A closed path on a unit sphere."
+  },
+  {
+    "id": "curve-epicycle-lift",
+    "title": "Lifted epicycle",
+    "family": "Space curves and constructions",
+    "formula": "(cos t+0.45cos 4t,sin t+0.45sin 4t,0.55sin 3t)",
+    "note": "Two planar rotating vectors and a harmonic height coordinate."
+  },
+  {
+    "id": "curve-damped-helix",
+    "title": "Exponentially damped helix",
+    "family": "Space curves and constructions",
+    "formula": "(0.19t,r cos t,r sin t), r=exp(−0.09t)",
+    "note": "The transverse radius decays monotonically along the axis."
+  },
+  {
+    "id": "curve-saddle-contour",
+    "title": "Lifted saddle contour family path",
+    "family": "Space curves and constructions",
+    "formula": "(cos t,sin t,cos 2t)",
+    "note": "Space intersection of z=x²−y² and x²+y²=1; height varies around the circle."
+  },
+  {
+    "id": "curve-cylindrical-slices",
+    "title": "Skew plane sections of a cylinder",
+    "family": "Space curves and constructions",
+    "formula": "(cos t,sin t,a cos t+b sin t+h)",
+    "note": "Two ellipses are sections of a common unit cylinder by distinct planes."
+  },
+  {
+    "id": "curve-cubic-bezier",
+    "title": "Spatial cubic Bézier and control polygon",
+    "family": "Space curves and constructions",
+    "formula": "B(t)=Σ binom(3,i)(1−t)^(3−i)t^i P_i",
+    "note": "Gold traces the control polygon. The cyan curve interpolates the two end controls."
+  },
+  {
+    "id": "curve-cycloidal-lift",
+    "title": "Cycloid and screw lift",
+    "family": "Space curves and constructions",
+    "formula": "(t−sin t,1−cos t,0.32t) with axial scale 0.45 on x",
+    "note": "The positive vertical pitch regularizes the planar projection's cusps."
+  },
+  {
+    "id": "phys-plane-wave",
+    "title": "Traveling plane wave",
+    "family": "Wave surfaces",
+    "formula": "h=0.52 cos(2.8x+1.6y)",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-crossing-waves",
+    "title": "Crossing coherent waves",
+    "family": "Wave surfaces",
+    "formula": "h=0.32[cos(4x)+cos(4y)]",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-wave-beats",
+    "title": "Spatial beat envelope",
+    "family": "Wave surfaces",
+    "formula": "h=0.34[cos(5x)+cos(6.5x)]",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-two-sources",
+    "title": "Two coherent circular sources",
+    "family": "Wave surfaces",
+    "formula": "h=0.3[cos(6r1)+cos(6r2)], sources at (±0.8,0)",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-localized-packet",
+    "title": "Gaussian wave packet",
+    "family": "Wave surfaces",
+    "formula": "h=exp(−x²−2y²) cos(7x)",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-membrane-12",
+    "title": "Membrane mode (1,2)",
+    "family": "Wave surfaces",
+    "formula": "h=sin(π(x+2)/4) sin(2π(y+2)/4)",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-membrane-23",
+    "title": "Membrane mode (2,3)",
+    "family": "Wave surfaces",
+    "formula": "h=sin(2π(x+2)/4) sin(3π(y+2)/4)",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-degenerate-pair",
+    "title": "Superposed membrane eigenmodes",
+    "family": "Wave surfaces",
+    "formula": "h=0.6[sin(X)sin(2Y)+sin(2X)sin(Y)], X=π(x+2)/4, Y=π(y+2)/4",
+    "note": "Snapshot of a scalar displacement field on a finite patch. Height units are arbitrary."
+  },
+  {
+    "id": "phys-elliptic-orbit",
+    "title": "Kepler ellipse about a focus",
+    "family": "Orbital geometry",
+    "formula": "x=a(cos E−e), y=a√(1−e²) sin E, a=1.4, e=0.68",
+    "note": "Inclined display plane. E is eccentric anomaly. Uniform E does not represent uniform time."
+  },
+  {
+    "id": "phys-inclined-orbits",
+    "title": "Intersecting orbital planes",
+    "family": "Orbital geometry",
+    "formula": "Two circular paths of radii 1.7 and 1.25 sharing a center; mutual inclination 0.92 rad.",
+    "note": "Their planes intersect along a node line. The unequal-radius paths are disjoint."
+  },
+  {
+    "id": "phys-binary-barycenter",
+    "title": "Binary barycentric trajectories",
+    "family": "Orbital geometry",
+    "formula": "r2=−1.5r1; m1/m2=1.5",
+    "note": "Bodies shown at the same eccentric anomaly. Sizes are schematic."
+  },
+  {
+    "id": "phys-hohmann",
+    "title": "Hohmann transfer arc",
+    "family": "Orbital geometry",
+    "formula": "Circular radii 1 and 2; transfer ellipse a=1.5, e=1/3.",
+    "note": "Coplanar impulsive transfer. The highlighted half-ellipse runs from periapsis to apoapsis."
+  },
+  {
+    "id": "phys-apsidal-precession",
+    "title": "Precessing apsidal direction",
+    "family": "Orbital geometry",
+    "formula": "r=1.25/(1+0.37 cos(0.92θ))",
+    "note": "Illustrative precessing trajectory; parameters prescribe geometry."
+  },
+  {
+    "id": "phys-linear-polarization",
+    "title": "Linear polarization",
+    "family": "Field polarization",
+    "formula": "E_y=0.72cos(3x), E_z=0.55cos(3x+0)",
+    "note": "Spatial snapshot of a transverse vector field. The ribbon of tips encodes vector components."
+  },
+  {
+    "id": "phys-circular-polarization",
+    "title": "Circular polarization",
+    "family": "Field polarization",
+    "formula": "E_y=0.72cos(3x), E_z=0.72cos(3x+1.5708)",
+    "note": "Spatial snapshot of a transverse vector field. The ribbon of tips encodes vector components."
+  },
+  {
+    "id": "phys-elliptic-polarization",
+    "title": "Elliptic polarization",
+    "family": "Field polarization",
+    "formula": "E_y=0.78cos(3x), E_z=0.35cos(3x+1.5708)",
+    "note": "Spatial snapshot of a transverse vector field. The ribbon of tips encodes vector components."
+  },
+  {
+    "id": "phys-magnetic-dipole",
+    "title": "Dipole meridian field lines",
+    "family": "Field geometry",
+    "formula": "r=L sin²θ",
+    "note": "Ideal point dipole. Geometry is truncated near the origin; spacing is schematic."
+  },
+  {
+    "id": "phys-cyclotron-helix",
+    "title": "Helical charged-particle path",
+    "family": "Field geometry",
+    "formula": "(x,y,z)=(0.8cos t,0.8sin t,0.15t)",
+    "note": "Constant speed and uniform longitudinal magnetic field, neglecting losses."
+  },
+  {
+    "id": "phys-p-z",
+    "title": "Axial p angular amplitude",
+    "family": "Angular amplitudes",
+    "formula": "r ∝ |cos θ| on the unit direction sphere.",
+    "note": "Encodes magnitude of the real angular factor only. Radial wavefunction, sign and probability density are omitted."
+  },
+  {
+    "id": "phys-d-xy",
+    "title": "Four-lobed d xy angular amplitude",
+    "family": "Angular amplitudes",
+    "formula": "r ∝ |2xy| on the unit direction sphere.",
+    "note": "Encodes magnitude of the real angular factor only. Radial wavefunction, sign and probability density are omitted."
+  },
+  {
+    "id": "phys-d-z2",
+    "title": "Axial d angular amplitude",
+    "family": "Angular amplitudes",
+    "formula": "r ∝ |(3z²−1)/2| on the unit direction sphere.",
+    "note": "Encodes magnitude of the real angular factor only. Radial wavefunction, sign and probability density are omitted."
+  },
+  {
+    "id": "phys-f-xyz",
+    "title": "Eight-lobed f xyz angular amplitude",
+    "family": "Angular amplitudes",
+    "formula": "r ∝ |3√3 xyz| on the unit direction sphere.",
+    "note": "Encodes magnitude of the real angular factor only. Radial wavefunction, sign and probability density are omitted."
+  },
+  {
+    "id": "phys-f-z3",
+    "title": "Axial f angular amplitude",
+    "family": "Angular amplitudes",
+    "formula": "r ∝ |(5z³−3z)/2| on the unit direction sphere.",
+    "note": "Encodes magnitude of the real angular factor only. Radial wavefunction, sign and probability density are omitted."
+  },
+  {
+    "id": "phys-causal-cones",
+    "title": "Past and future light cones",
+    "family": "Spacetime geometry",
+    "formula": "ct=±√(x²+y²)",
+    "note": "Flat spacetime with one spatial dimension suppressed; equal coordinate units."
+  },
+  {
+    "id": "phys-mass-shell",
+    "title": "Positive energy mass shell",
+    "family": "Relativistic geometry",
+    "formula": "E=√(1+p_x²+p_y²), m=c=1",
+    "note": "Positive energy branch in two momentum dimensions."
+  },
+  {
+    "id": "phys-flamms-surface",
+    "title": "Schwarzschild spatial embedding",
+    "family": "Spacetime geometry",
+    "formula": "z=2√(r_s(r−r_s)), r_s=1",
+    "note": "Equatorial constant Schwarzschild-time exterior slice embedded in Euclidean 3-space."
+  },
+  {
+    "id": "phys-harmonic-phase",
+    "title": "Harmonic oscillator energy surface",
+    "family": "Phase geometry",
+    "formula": "H=(q²+p²)/2",
+    "note": "Dimensionless Hamiltonian. Gold level set has H=1/2."
+  },
+  {
+    "id": "phys-pendulum-separatrix",
+    "title": "Pendulum separatrix on energy surface",
+    "family": "Phase geometry",
+    "formula": "H=p²/2+1−cos q; H=2 gives p=±2cos(q/2) for |q|≤π.",
+    "note": "Dimensionless ideal pendulum, one angle period shown."
+  },
+  {
+    "id": "phys-double-well-energy",
+    "title": "Double-well energy landscape",
+    "family": "Phase geometry",
+    "formula": "H=p²/2+(q²−1)²",
+    "note": "Minima at (±1,0) and saddle at (0,0). Energy axis in model units."
+  },
+  {
+    "id": "phys-bloch-precession",
+    "title": "Bloch latitude under axial precession",
+    "family": "State geometry",
+    "formula": "n=(sin θ cos φ,sin θ sin φ,cos θ), θ=0.95",
+    "note": "Pure qubit direction. A sparse wire globe exposes the direction vector; tip radius one."
+  },
+  {
+    "id": "torus-ring",
+    "title": "Ring torus",
+    "family": "Geometry of revolution",
+    "formula": "((1.5+0.54 cos v) cos u, (1.5+0.54 cos v) sin u, 0.54 sin v)",
+    "note": "Revolve a radius-0.54 circle about an axis 1.5 units from its center."
+  },
+  {
+    "id": "elliptic-hyperboloid",
+    "title": "One-sheet hyperboloid",
+    "family": "Quadrics",
+    "formula": "(1.05 cosh v cos u, 0.78 cosh v sin u, 1.15 sinh v)",
+    "note": "Horizontal sections are ellipses. The depicted surface stops at v=±1.15."
+  },
+  {
+    "id": "two-sheet-hyperboloid",
+    "title": "Two-sheet hyperboloid",
+    "family": "Quadrics",
+    "formula": "(sinh v cos u, 0.76 sinh v sin u, ±0.9 cosh v)",
+    "note": "Two independently selectable sheets. Their tips lie at z=±0.9."
+  },
+  {
+    "id": "elliptic-paraboloid",
+    "title": "Elliptic paraboloid",
+    "family": "Quadrics",
+    "formula": "(1.2v cos u, 0.8v sin u, 0.7v²)",
+    "note": "z≥0. Each positive horizontal level gives an ellipse."
+  },
+  {
+    "id": "doubly-ruled-saddle",
+    "title": "Doubly ruled saddle",
+    "family": "Quadrics",
+    "formula": "(u,v,0.85uv)",
+    "note": "Fix either parameter to obtain a straight ruling."
+  },
+  {
+    "id": "triaxial-ellipsoid",
+    "title": "Triaxial ellipsoid",
+    "family": "Quadrics",
+    "formula": "(1.65 cos v cos u, 1.1 cos v sin u, 0.76 sin v)",
+    "note": "The three principal semiaxes are unequal; compare orthogonal projections."
+  },
+  {
+    "id": "double-elliptic-cone",
+    "title": "Double elliptic cone",
+    "family": "Quadrics",
+    "formula": "(1.25v cos u, 0.82v sin u, v)",
+    "note": "The origin is a singular vertex. Both nappes share it."
+  },
+  {
+    "id": "catenoid-neck",
+    "title": "Catenoid neck",
+    "family": "Minimal surfaces",
+    "formula": "(a cosh(v/a) cos u, a cosh(v/a) sin u, v), a=0.68",
+    "note": "Truncated minimal surface of revolution. The smallest circle has radius a."
+  },
+  {
+    "id": "helicoid-sheet",
+    "title": "Ruled helicoid",
+    "family": "Minimal surfaces",
+    "formula": "(v cos u, v sin u, 0.19u)",
+    "note": "Finite patch of the minimal helicoid. Each fixed u determines a straight ruling."
+  },
+  {
+    "id": "associate-minimal",
+    "title": "Catenoid–helicoid associate",
+    "family": "Minimal surfaces",
+    "formula": "cos(a) C + sin(a) H; C=(cosh v cos u, cosh v sin u, v), H=(sinh v sin u, −sinh v cos u, u), a=π/3",
+    "note": "A local isometric associate-family patch. Its parameter cuts are free boundaries."
+  },
+  {
+    "id": "enneper-patch",
+    "title": "Enneper minimal patch",
+    "family": "Minimal surfaces",
+    "formula": "(u−u³/3+uv², v−v³/3+vu², u²−v²)",
+    "note": "An immersed minimal surface. Extending this local patch can introduce self-intersections."
+  },
+  {
+    "id": "scherk-graph",
+    "title": "Scherk minimal graph",
+    "family": "Minimal surfaces",
+    "formula": "z=log(cos y / cos x)",
+    "note": "Interior patch strictly inside |x|,|y|<π/2; the vertical asymptotes are excluded."
+  },
+  {
+    "id": "mobius-band",
+    "title": "Möbius band",
+    "family": "Topology",
+    "formula": "((1.5+v cos(u/2)) cos u, (1.5+v cos(u/2)) sin u, v sin(u/2))",
+    "note": "The two parameter ends match after v changes sign. The band has one boundary component."
+  },
+  {
+    "id": "figure-eight-klein",
+    "title": "Figure-eight Klein immersion",
+    "family": "Topology",
+    "formula": "s=2.4+cos(u/2)sin v−sin(u/2)sin(2v); (s cos u,s sin u,sin(u/2)sin v+cos(u/2)sin(2v))",
+    "note": "Immersion in three-space. Visibly crossing sheets correspond to distinct parameters."
+  },
+  {
+    "id": "whitney-umbrella",
+    "title": "Whitney umbrella",
+    "family": "Singular surfaces",
+    "formula": "(uv,u,v²)",
+    "note": "A double curve for v and −v at u=0 meets the pinch point at the origin."
+  },
+  {
+    "id": "cross-cap-veronese",
+    "title": "Roman surface",
+    "family": "Singular surfaces",
+    "formula": "(bc,ca,ab), (a,b,c)=(cos v cos u,cos v sin u,sin v)",
+    "note": "Antipodal points map together. The hemisphere parameter domain avoids a second full covering; singular curves remain."
+  },
+  {
+    "id": "helical-developable",
+    "title": "Helix tangent developable",
+    "family": "Ruled surfaces",
+    "formula": "c(u)+v c′(u); c=(cos u,sin u,0.3u)",
+    "note": "The edge v=0 is singular. Only the positive-v side is included."
+  },
+  {
+    "id": "conoid-ruling",
+    "title": "Plücker conoid",
+    "family": "Ruled surfaces",
+    "formula": "(v cos u,v sin u,sin(2u))",
+    "note": "Fixed-u rulings are horizontal. Multiple parameter points meet on the central axis."
+  },
+  {
+    "id": "twisted-cubic-developable",
+    "title": "Twisted cubic tangent surface",
+    "family": "Ruled surfaces",
+    "formula": "(u,u²,u³)+v(1,2u,3u²)",
+    "note": "Straight tangent generators form the surface. The curve v=0 is its edge of regression."
+  },
+  {
+    "id": "oblique-cone",
+    "title": "Oblique cone",
+    "family": "Ruled surfaces",
+    "formula": "((1−v)cos u+0.82v,(1−v)sin u,1.9v)",
+    "note": "Generators join a circular base rim to an off-axis apex. The base is open."
+  },
+  {
+    "id": "spherical-wedge",
+    "title": "Spherical volume wedge",
+    "family": "Coordinate geometry",
+    "formula": "r≤1.6, −0.35≤φ≤1.9, 0.45≤θ≤2.5; coordinates=(r sin θ cos φ,r sin θ sin φ,r cos θ)",
+    "note": "All five outer faces are separate patches. Use to explain the r² sin θ volume factor."
+  },
+  {
+    "id": "logarithm-helicoid",
+    "title": "Complex logarithm sheets",
+    "family": "Complex analysis",
+    "formula": "(r cos θ,r sin θ,θ/π), 0.2≤r≤1.5",
+    "note": "Height shows the unwrapped argument divided by π. The real logarithmic magnitude is absent; the origin is excluded."
+  },
+  {
+    "id": "square-root-sheet",
+    "title": "Square root real-part sheets",
+    "family": "Complex analysis",
+    "formula": "(r cos θ,r sin θ,√r cos(θ/2)), 0≤θ≤4π",
+    "note": "Height represents Re sqrt(z) on both branches. Coincident projected heights need not denote identical complex values."
+  },
+  {
+    "id": "cube-root-sheet",
+    "title": "Cube root imaginary-part sheets",
+    "family": "Complex analysis",
+    "formula": "(r cos θ,r sin θ,r^(1/3) sin(θ/3)), 0≤θ≤6π",
+    "note": "Three branches shown by one continuous parameter. Only the imaginary part is encoded in height."
+  },
+  {
+    "id": "reciprocal-real",
+    "title": "Reciprocal real-part surface",
+    "family": "Complex analysis",
+    "formula": "(r cos θ,r sin θ,cos θ/r), 0.35≤r≤2",
+    "note": "Height is Re(1/z). A central hole removes the pole and its unbounded neighborhood."
+  },
+  {
+    "id": "complex-sine-real",
+    "title": "Real part of complex sine",
+    "family": "Complex analysis",
+    "formula": "z=sin x cosh y",
+    "note": "Only the real component of sin(x+iy) appears as vertical displacement."
+  },
+  {
+    "id": "complex-square-magnitude",
+    "title": "Modulus of a factored polynomial",
+    "family": "Complex analysis",
+    "formula": "z=|(x+iy)²−1|=√((x−1)²+y²)√((x+1)²+y²)",
+    "note": "The two zero-height points at x=±1 indicate distinct roots. Magnitude alone discards phase."
+  },
+  {
+    "id": "monkey-saddle",
+    "title": "Monkey saddle",
+    "family": "Critical points",
+    "formula": "z=x³−3xy²",
+    "note": "Three descending valleys meet at a degenerate critical point at the origin."
+  },
+  {
+    "id": "sombrero-potential",
+    "title": "Ring of potential minima",
+    "family": "Potential landscapes",
+    "formula": "V(r)=(r²−1)²",
+    "note": "Height represents potential in dimensionless units; the minimum set is r=1."
+  },
+  {
+    "id": "tilted-double-well",
+    "title": "Asymmetric double well",
+    "family": "Potential landscapes",
+    "formula": "V(x,y)=(x²−1)²+0.65y²+0.23x",
+    "note": "A dimensionless toy potential. The linear tilt breaks the symmetry of the two wells."
+  },
+  {
+    "id": "gaussian-mixture",
+    "title": "Two Gaussian peaks",
+    "family": "Scalar fields",
+    "formula": "z=e^[−3((x+0.8)²+y²)]+0.78e^[−4((x−0.65)²+(y−0.35)²)]",
+    "note": "A scalar mixture with unequal amplitudes. This profile is unnormalized."
+  },
+  {
+    "id": "gaussian-derivative",
+    "title": "Gaussian derivative lobes",
+    "family": "Scalar fields",
+    "formula": "z=−2x exp(−x²−y²)",
+    "note": "The x derivative of a Gaussian changes sign on x=0."
+  },
+  {
+    "id": "laplacian-gaussian",
+    "title": "Laplacian of a Gaussian",
+    "family": "Scalar fields",
+    "formula": "z=4(r²−1)e^(−r²)",
+    "note": "This is the two-dimensional Laplacian of exp(−r²); sign changes at r=1."
+  },
+  {
+    "id": "airy-like-sinc",
+    "title": "Radial sinc surface",
+    "family": "Scalar fields",
+    "formula": "z=sin(5r)/(5r), z(0)=1",
+    "note": "Radial sinc amplitude. An Airy diffraction pattern uses a different radial function."
+  },
+  {
+    "id": "standing-membrane",
+    "title": "Square membrane mode (2,3)",
+    "family": "Wave geometry",
+    "formula": "z=sin(2πx)sin(3πy), 0≤x,y≤1",
+    "note": "Dimensionless displacement snapshot of a fixed-edge square membrane mode; every edge is nodal."
+  },
+  {
+    "id": "azimuthal-wave",
+    "title": "Annular angular standing pattern",
+    "family": "Wave geometry",
+    "formula": "(r cos θ,r sin θ,0.45 sin(4θ)sin(π(r−0.6)/1.1))",
+    "note": "Illustrative separable field, zero on both annular boundaries; no eigenfrequency is asserted."
+  },
+  {
+    "id": "superellipsoid",
+    "title": "Rounded superellipsoid",
+    "family": "Shape families",
+    "formula": "(1.4 C(v)C(u),1.05 C(v)S(u),0.95 S(v)), C(t)=sgn(cos t)|cos t|^0.45, S analogous",
+    "note": "Coordinate sections are superellipses. The exponent controls the transition toward a box."
+  },
+  {
+    "id": "dini-patch",
+    "title": "Dini pseudospherical patch",
+    "family": "Differential geometry",
+    "formula": "(cos u sin v, sin u sin v, cos v+log(tan(v/2))+0.16u)",
+    "note": "A finite constant-negative-curvature patch. The singular end at v=0 is excluded."
+  },
+  {
+    "id": "pseudosphere",
+    "title": "Tractricoid",
+    "family": "Differential geometry",
+    "formula": "(sech v cos u,sech v sin u,v−tanh v)",
+    "note": "Revolution of a tractrix branch. The rim and finite terminal cut bound this displayed patch."
+  },
+  {
+    "id": "spiral-shell",
+    "title": "Self-similar spiral shell",
+    "family": "Shape families",
+    "formula": "(e^(0.14u)(1+0.34cos v)cos u,e^(0.14u)(1+0.34cos v)sin u,e^(0.14u)(0.75+0.34sin v))",
+    "note": "A swept circle grows exponentially with azimuth. A geometric construction in arbitrary units."
+  }
+]
