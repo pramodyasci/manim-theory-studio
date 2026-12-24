@@ -38,3 +38,6 @@ Muse owns all external audio work. Removed active audio integrations and optiona
 
 ## Owner visual references (design study only)
 Fourteen owner-provided videos were visually sampled and distilled into general techniques in [the reference style playbook](../docs/reference_style_playbook.md). No external implementation, footage, design assets, recordings or dependencies were adopted from them. Their license and scientific claims have not been established; the supplied media are not included in this public repository. New implementations follow the adoption process above.
+
+### Via Brevis artwork
+The [artwork library](../artwork/README.md) consists of original formula-generated SVG paths. Manim CE's existing SVGMobject imports these assets directly. The artwork generator uses the Python standard library.

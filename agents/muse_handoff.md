@@ -62,3 +62,5 @@ Use [the script and subtitle workflow](../docs/script_subtitles.md) and the scri
 ## Reference-inspired visual production (mandatory)
 
 Follow [the 14-reference visual playbook](../docs/reference_style_playbook.md) before every storyboard. Choose a recipe ID R1–R7, record a synchronized mathematical state plan, safe-area composition and motivated camera beats, then complete the reference-quality checklist on the actual preview and final MP4. The owner’s references are quality inspiration only: no copying their assets, exact layouts, branding or creative sequences. Do not claim the reference quality has been achieved until the independent reviews pass. Use the existing approved duration profiles; shorter experiments require explicit owner approval.
+
+Choose reusable static illustrations from the [100-plate artwork library](../artwork/README.md). Read the catalog model and scaling notes before use. For a changing camera or state, reconstruct the mathematical object from the model and verify it against the claim ledger.

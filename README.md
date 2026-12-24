@@ -98,3 +98,6 @@ The original scenes are starter components, not complete published videos. Exten
 ## Verification
 
 Pure mathematical tests and compilation are run separately from rendering. Render CI is provided in `.github/workflows/smoke.yml`. Do not label a component render-verified until a real render and visual review pass. See [docs/verification.md](docs/verification.md).
+
+## Original artwork
+Browse the [100 reusable math and physics SVG plates](artwork/README.md), illustrated indexes, model catalog and Manim CE example.

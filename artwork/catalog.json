@@ -1,0 +1,702 @@
+[
+  {
+    "id": "parabola",
+    "title": "Parabola",
+    "family": "graphs",
+    "model": "y = x², −2 ≤ x ≤ 2",
+    "file": "graphs/parabola.svg"
+  },
+  {
+    "id": "cubic",
+    "title": "Cubic",
+    "family": "graphs",
+    "model": "y = x³, −2 ≤ x ≤ 2",
+    "file": "graphs/cubic.svg"
+  },
+  {
+    "id": "quartic-wells",
+    "title": "Quartic wells",
+    "family": "graphs",
+    "model": "y = (x²−1)², −2 ≤ x ≤ 2",
+    "file": "graphs/quartic-wells.svg"
+  },
+  {
+    "id": "absolute-value",
+    "title": "Absolute value",
+    "family": "graphs",
+    "model": "y = |x|, −2 ≤ x ≤ 2",
+    "file": "graphs/absolute-value.svg"
+  },
+  {
+    "id": "cube-root",
+    "title": "Cube root",
+    "family": "graphs",
+    "model": "y = real cube root of x, −2 ≤ x ≤ 2",
+    "file": "graphs/cube-root.svg"
+  },
+  {
+    "id": "sine",
+    "title": "Sine",
+    "family": "graphs",
+    "model": "y = sin(πx), −2 ≤ x ≤ 2",
+    "file": "graphs/sine.svg"
+  },
+  {
+    "id": "cosine",
+    "title": "Cosine",
+    "family": "graphs",
+    "model": "y = cos(πx), −2 ≤ x ≤ 2",
+    "file": "graphs/cosine.svg"
+  },
+  {
+    "id": "gaussian",
+    "title": "Gaussian",
+    "family": "graphs",
+    "model": "y = exp(−x²), −2 ≤ x ≤ 2",
+    "file": "graphs/gaussian.svg"
+  },
+  {
+    "id": "lorentzian",
+    "title": "Lorentzian",
+    "family": "graphs",
+    "model": "y = 1/(1+x²), −2 ≤ x ≤ 2",
+    "file": "graphs/lorentzian.svg"
+  },
+  {
+    "id": "logistic",
+    "title": "Logistic",
+    "family": "graphs",
+    "model": "y = 1/(1+exp(−3x)), −2 ≤ x ≤ 2",
+    "file": "graphs/logistic.svg"
+  },
+  {
+    "id": "hyperbolic-tangent",
+    "title": "Hyperbolic tangent",
+    "family": "graphs",
+    "model": "y = tanh(2x), −2 ≤ x ≤ 2",
+    "file": "graphs/hyperbolic-tangent.svg"
+  },
+  {
+    "id": "catenary",
+    "title": "Catenary",
+    "family": "graphs",
+    "model": "y = cosh(x), −2 ≤ x ≤ 2",
+    "file": "graphs/catenary.svg"
+  },
+  {
+    "id": "arctangent",
+    "title": "Arctangent",
+    "family": "graphs",
+    "model": "y = atan(x), −2 ≤ x ≤ 2",
+    "file": "graphs/arctangent.svg"
+  },
+  {
+    "id": "inverse-hyperbolic-sine",
+    "title": "Inverse hyperbolic sine",
+    "family": "graphs",
+    "model": "y = asinh(x), −2 ≤ x ≤ 2",
+    "file": "graphs/inverse-hyperbolic-sine.svg"
+  },
+  {
+    "id": "sinc",
+    "title": "Sinc",
+    "family": "graphs",
+    "model": "y = sin(πx)/(πx), continuous extension at zero, −2 ≤ x ≤ 2",
+    "file": "graphs/sinc.svg"
+  },
+  {
+    "id": "error-function",
+    "title": "Error function",
+    "family": "graphs",
+    "model": "y = erf(x), −2 ≤ x ≤ 2",
+    "file": "graphs/error-function.svg"
+  },
+  {
+    "id": "exponential-decay",
+    "title": "Exponential decay",
+    "family": "graphs",
+    "model": "y = exp(−x), −2 ≤ x ≤ 2",
+    "file": "graphs/exponential-decay.svg"
+  },
+  {
+    "id": "damped-oscillation",
+    "title": "Damped oscillation",
+    "family": "graphs",
+    "model": "y = exp(−0.65(x+2)) cos(6x), −2 ≤ x ≤ 2",
+    "file": "graphs/damped-oscillation.svg"
+  },
+  {
+    "id": "tent-pulse",
+    "title": "Tent pulse",
+    "family": "graphs",
+    "model": "y = max(0,1−|x|), −2 ≤ x ≤ 2",
+    "file": "graphs/tent-pulse.svg"
+  },
+  {
+    "id": "chirp-waveform",
+    "title": "Chirp waveform",
+    "family": "graphs",
+    "model": "y = sin(2(x+2)²), −2 ≤ x ≤ 2",
+    "file": "graphs/chirp-waveform.svg"
+  },
+  {
+    "id": "ellipse",
+    "title": "Ellipse",
+    "family": "curves",
+    "model": "(2cos t,sin t), 0 ≤ t ≤ 2π",
+    "file": "curves/ellipse.svg"
+  },
+  {
+    "id": "astroid",
+    "title": "Astroid",
+    "family": "curves",
+    "model": "(cos³t,sin³t), 0 ≤ t ≤ 2π",
+    "file": "curves/astroid.svg"
+  },
+  {
+    "id": "deltoid",
+    "title": "Deltoid",
+    "family": "curves",
+    "model": "(2cos t+cos 2t,2sin t−sin 2t), 0 ≤ t ≤ 2π",
+    "file": "curves/deltoid.svg"
+  },
+  {
+    "id": "nephroid",
+    "title": "Nephroid",
+    "family": "curves",
+    "model": "(3cos t−cos 3t,3sin t−sin 3t), 0 ≤ t ≤ 2π",
+    "file": "curves/nephroid.svg"
+  },
+  {
+    "id": "cycloid",
+    "title": "Cycloid",
+    "family": "curves",
+    "model": "(t−sin t,1−cos t), 0 ≤ t ≤ 4π",
+    "file": "curves/cycloid.svg"
+  },
+  {
+    "id": "curtate-cycloid",
+    "title": "Curtate cycloid",
+    "family": "curves",
+    "model": "(t−0.6sin t,1−0.6cos t), 0 ≤ t ≤ 4π",
+    "file": "curves/curtate-cycloid.svg"
+  },
+  {
+    "id": "prolate-cycloid",
+    "title": "Prolate cycloid",
+    "family": "curves",
+    "model": "(t−1.6sin t,1−1.6cos t), 0 ≤ t ≤ 4π",
+    "file": "curves/prolate-cycloid.svg"
+  },
+  {
+    "id": "circle-involute",
+    "title": "Circle involute",
+    "family": "curves",
+    "model": "(cos t+t sin t,sin t−t cos t), 0 ≤ t ≤ 3π",
+    "file": "curves/circle-involute.svg"
+  },
+  {
+    "id": "gerono-lemniscate",
+    "title": "Gerono lemniscate",
+    "family": "curves",
+    "model": "(sin t,sin t cos t), 0 ≤ t ≤ 2π",
+    "file": "curves/gerono-lemniscate.svg"
+  },
+  {
+    "id": "trigonometric-knot-projection",
+    "title": "Trigonometric knot projection",
+    "family": "curves",
+    "model": "(sin t+2sin 2t,cos t−2cos 2t), 0 ≤ t ≤ 2π",
+    "file": "curves/trigonometric-knot-projection.svg"
+  },
+  {
+    "id": "lissajous-1-by-2",
+    "title": "Lissajous 1 by 2",
+    "family": "curves",
+    "model": "(sin(1t+π/4),sin(2t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-1-by-2.svg"
+  },
+  {
+    "id": "lissajous-2-by-3",
+    "title": "Lissajous 2 by 3",
+    "family": "curves",
+    "model": "(sin(2t+π/4),sin(3t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-2-by-3.svg"
+  },
+  {
+    "id": "lissajous-3-by-4",
+    "title": "Lissajous 3 by 4",
+    "family": "curves",
+    "model": "(sin(3t+π/4),sin(4t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-3-by-4.svg"
+  },
+  {
+    "id": "lissajous-3-by-5",
+    "title": "Lissajous 3 by 5",
+    "family": "curves",
+    "model": "(sin(3t+π/4),sin(5t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-3-by-5.svg"
+  },
+  {
+    "id": "lissajous-4-by-5",
+    "title": "Lissajous 4 by 5",
+    "family": "curves",
+    "model": "(sin(4t+π/4),sin(5t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-4-by-5.svg"
+  },
+  {
+    "id": "lissajous-2-by-5",
+    "title": "Lissajous 2 by 5",
+    "family": "curves",
+    "model": "(sin(2t+π/4),sin(5t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-2-by-5.svg"
+  },
+  {
+    "id": "lissajous-4-by-7",
+    "title": "Lissajous 4 by 7",
+    "family": "curves",
+    "model": "(sin(4t+π/4),sin(7t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-4-by-7.svg"
+  },
+  {
+    "id": "lissajous-5-by-6",
+    "title": "Lissajous 5 by 6",
+    "family": "curves",
+    "model": "(sin(5t+π/4),sin(6t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-5-by-6.svg"
+  },
+  {
+    "id": "lissajous-5-by-7",
+    "title": "Lissajous 5 by 7",
+    "family": "curves",
+    "model": "(sin(5t+π/4),sin(7t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-5-by-7.svg"
+  },
+  {
+    "id": "lissajous-3-by-8",
+    "title": "Lissajous 3 by 8",
+    "family": "curves",
+    "model": "(sin(3t+π/4),sin(8t)), 0 ≤ t ≤ 2π",
+    "file": "curves/lissajous-3-by-8.svg"
+  },
+  {
+    "id": "cardioid",
+    "title": "Cardioid",
+    "family": "polar",
+    "model": "r = 1−cos θ, 0 ≤ θ ≤ 2π",
+    "file": "polar/cardioid.svg"
+  },
+  {
+    "id": "inner-loop-limacon",
+    "title": "Inner loop limacon",
+    "family": "polar",
+    "model": "r = 0.5+cos θ, 0 ≤ θ ≤ 2π",
+    "file": "polar/inner-loop-limacon.svg"
+  },
+  {
+    "id": "dimpled-limacon",
+    "title": "Dimpled limacon",
+    "family": "polar",
+    "model": "r = 1.2+cos θ, 0 ≤ θ ≤ 2π",
+    "file": "polar/dimpled-limacon.svg"
+  },
+  {
+    "id": "archimedean-spiral",
+    "title": "Archimedean spiral",
+    "family": "polar",
+    "model": "r = θ, 0 ≤ θ ≤ 5π",
+    "file": "polar/archimedean-spiral.svg"
+  },
+  {
+    "id": "fermat-spiral",
+    "title": "Fermat spiral",
+    "family": "polar",
+    "model": "r = √θ, 0 ≤ θ ≤ 5π",
+    "file": "polar/fermat-spiral.svg"
+  },
+  {
+    "id": "logarithmic-spiral",
+    "title": "Logarithmic spiral",
+    "family": "polar",
+    "model": "r = exp(0.18θ), 0 ≤ θ ≤ 5π",
+    "file": "polar/logarithmic-spiral.svg"
+  },
+  {
+    "id": "hyperbolic-spiral",
+    "title": "Hyperbolic spiral",
+    "family": "polar",
+    "model": "r = 1/(1+θ), 0 ≤ θ ≤ 5π",
+    "file": "polar/hyperbolic-spiral.svg"
+  },
+  {
+    "id": "lituus-segment",
+    "title": "Lituus segment",
+    "family": "polar",
+    "model": "r = 1/√(1+θ), 0 ≤ θ ≤ 5π",
+    "file": "polar/lituus-segment.svg"
+  },
+  {
+    "id": "polar-ellipse",
+    "title": "Polar ellipse",
+    "family": "polar",
+    "model": "r = 1/(1+0.65cos θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/polar-ellipse.svg"
+  },
+  {
+    "id": "butterfly-curve",
+    "title": "Butterfly curve",
+    "family": "polar",
+    "model": "r = exp(sin θ)−2cos 4θ+sin⁵((2θ−π)/24), 0 ≤ θ ≤ 24π",
+    "file": "polar/butterfly-curve.svg"
+  },
+  {
+    "id": "rose-harmonic-2",
+    "title": "Rose harmonic 2",
+    "family": "polar",
+    "model": "r = cos(2θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/rose-harmonic-2.svg"
+  },
+  {
+    "id": "rose-harmonic-3",
+    "title": "Rose harmonic 3",
+    "family": "polar",
+    "model": "r = cos(3θ), 0 ≤ θ ≤ 1π",
+    "file": "polar/rose-harmonic-3.svg"
+  },
+  {
+    "id": "rose-harmonic-4",
+    "title": "Rose harmonic 4",
+    "family": "polar",
+    "model": "r = cos(4θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/rose-harmonic-4.svg"
+  },
+  {
+    "id": "rose-harmonic-5",
+    "title": "Rose harmonic 5",
+    "family": "polar",
+    "model": "r = cos(5θ), 0 ≤ θ ≤ 1π",
+    "file": "polar/rose-harmonic-5.svg"
+  },
+  {
+    "id": "rose-harmonic-6",
+    "title": "Rose harmonic 6",
+    "family": "polar",
+    "model": "r = cos(6θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/rose-harmonic-6.svg"
+  },
+  {
+    "id": "rose-harmonic-7",
+    "title": "Rose harmonic 7",
+    "family": "polar",
+    "model": "r = cos(7θ), 0 ≤ θ ≤ 1π",
+    "file": "polar/rose-harmonic-7.svg"
+  },
+  {
+    "id": "ripple-ring-3",
+    "title": "Ripple ring 3",
+    "family": "polar",
+    "model": "r = 1+0.2cos(3θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/ripple-ring-3.svg"
+  },
+  {
+    "id": "ripple-ring-4",
+    "title": "Ripple ring 4",
+    "family": "polar",
+    "model": "r = 1+0.2cos(4θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/ripple-ring-4.svg"
+  },
+  {
+    "id": "ripple-ring-5",
+    "title": "Ripple ring 5",
+    "family": "polar",
+    "model": "r = 1+0.2cos(5θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/ripple-ring-5.svg"
+  },
+  {
+    "id": "ripple-ring-6",
+    "title": "Ripple ring 6",
+    "family": "polar",
+    "model": "r = 1+0.2cos(6θ), 0 ≤ θ ≤ 2π",
+    "file": "polar/ripple-ring-6.svg"
+  },
+  {
+    "id": "source",
+    "title": "Source",
+    "family": "fields",
+    "model": "(x,y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/source.svg"
+  },
+  {
+    "id": "sink",
+    "title": "Sink",
+    "family": "fields",
+    "model": "(−x,−y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/sink.svg"
+  },
+  {
+    "id": "positive-rotation",
+    "title": "Positive rotation",
+    "family": "fields",
+    "model": "(−y,x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/positive-rotation.svg"
+  },
+  {
+    "id": "negative-rotation",
+    "title": "Negative rotation",
+    "family": "fields",
+    "model": "(y,−x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/negative-rotation.svg"
+  },
+  {
+    "id": "saddle-field",
+    "title": "Saddle field",
+    "family": "fields",
+    "model": "(x,−y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/saddle-field.svg"
+  },
+  {
+    "id": "diagonal-saddle",
+    "title": "Diagonal saddle",
+    "family": "fields",
+    "model": "(y,x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/diagonal-saddle.svg"
+  },
+  {
+    "id": "spiral-sink",
+    "title": "Spiral sink",
+    "family": "fields",
+    "model": "(−x−2y,2x−y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/spiral-sink.svg"
+  },
+  {
+    "id": "spiral-source",
+    "title": "Spiral source",
+    "family": "fields",
+    "model": "(x−2y,2x+y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/spiral-source.svg"
+  },
+  {
+    "id": "horizontal-shear",
+    "title": "Horizontal shear",
+    "family": "fields",
+    "model": "(y,0); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/horizontal-shear.svg"
+  },
+  {
+    "id": "vertical-shear",
+    "title": "Vertical shear",
+    "family": "fields",
+    "model": "(0,x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/vertical-shear.svg"
+  },
+  {
+    "id": "uniform-flow",
+    "title": "Uniform flow",
+    "family": "fields",
+    "model": "(1,0); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/uniform-flow.svg"
+  },
+  {
+    "id": "parabolic-channel",
+    "title": "Parabolic channel",
+    "family": "fields",
+    "model": "(1−y²,0); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/parabolic-channel.svg"
+  },
+  {
+    "id": "cellular-flow",
+    "title": "Cellular flow",
+    "family": "fields",
+    "model": "(sin πx cos πy,−cos πx sin πy); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/cellular-flow.svg"
+  },
+  {
+    "id": "potential-bowl",
+    "title": "Potential bowl",
+    "family": "fields",
+    "model": "(2x,4y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/potential-bowl.svg"
+  },
+  {
+    "id": "complex-square-field",
+    "title": "Complex square field",
+    "family": "fields",
+    "model": "(x²−y²,2xy); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/complex-square-field.svg"
+  },
+  {
+    "id": "pendulum-phase-field",
+    "title": "Pendulum phase field",
+    "family": "fields",
+    "model": "(y,−sin x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/pendulum-phase-field.svg"
+  },
+  {
+    "id": "double-well-phase-field",
+    "title": "Double well phase field",
+    "family": "fields",
+    "model": "(y,x−x³); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/double-well-phase-field.svg"
+  },
+  {
+    "id": "damped-oscillator",
+    "title": "Damped oscillator",
+    "family": "fields",
+    "model": "(y,−x−0.7y); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/damped-oscillator.svg"
+  },
+  {
+    "id": "tilted-transport",
+    "title": "Tilted transport",
+    "family": "fields",
+    "model": "(1,x); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/tilted-transport.svg"
+  },
+  {
+    "id": "sinusoidal-transport",
+    "title": "Sinusoidal transport",
+    "family": "fields",
+    "model": "(1,cos πx); normalized direction arrows, zeros omitted; x=i/3, y=j/3.",
+    "file": "fields/sinusoidal-transport.svg"
+  },
+  {
+    "id": "elliptic-bowl",
+    "title": "Elliptic bowl",
+    "family": "surfaces",
+    "model": "z = x²+y² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/elliptic-bowl.svg"
+  },
+  {
+    "id": "hyperbolic-paraboloid",
+    "title": "Hyperbolic paraboloid",
+    "family": "surfaces",
+    "model": "z = x²−y² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/hyperbolic-paraboloid.svg"
+  },
+  {
+    "id": "cone",
+    "title": "Cone",
+    "family": "surfaces",
+    "model": "z = √(x²+y²) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/cone.svg"
+  },
+  {
+    "id": "gaussian-hill",
+    "title": "Gaussian hill",
+    "family": "surfaces",
+    "model": "z = exp(−2r²) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/gaussian-hill.svg"
+  },
+  {
+    "id": "radial-wave",
+    "title": "Radial wave",
+    "family": "surfaces",
+    "model": "z = cos(5r) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/radial-wave.svg"
+  },
+  {
+    "id": "radial-sinc",
+    "title": "Radial sinc",
+    "family": "surfaces",
+    "model": "z = sin(6r)/(6r) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/radial-sinc.svg"
+  },
+  {
+    "id": "corrugated-sheet",
+    "title": "Corrugated sheet",
+    "family": "surfaces",
+    "model": "z = sin(4x) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/corrugated-sheet.svg"
+  },
+  {
+    "id": "interference-sheet",
+    "title": "Interference sheet",
+    "family": "surfaces",
+    "model": "z = sin(4x)+sin(4y) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/interference-sheet.svg"
+  },
+  {
+    "id": "standing-mode",
+    "title": "Standing mode",
+    "family": "surfaces",
+    "model": "z = cos(πx)cos(πy) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/standing-mode.svg"
+  },
+  {
+    "id": "monkey-saddle",
+    "title": "Monkey saddle",
+    "family": "surfaces",
+    "model": "z = x³−3xy² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/monkey-saddle.svg"
+  },
+  {
+    "id": "saddle-product",
+    "title": "Saddle product",
+    "family": "surfaces",
+    "model": "z = xy on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/saddle-product.svg"
+  },
+  {
+    "id": "folded-sheet",
+    "title": "Folded sheet",
+    "family": "surfaces",
+    "model": "z = |x| on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/folded-sheet.svg"
+  },
+  {
+    "id": "pyramid",
+    "title": "Pyramid",
+    "family": "surfaces",
+    "model": "z = max(|x|,|y|) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/pyramid.svg"
+  },
+  {
+    "id": "double-trough",
+    "title": "Double trough",
+    "family": "surfaces",
+    "model": "z = (x²−0.5)²+0.2y² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/double-trough.svg"
+  },
+  {
+    "id": "ring-trough",
+    "title": "Ring trough",
+    "family": "surfaces",
+    "model": "z = (r²−0.6)² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/ring-trough.svg"
+  },
+  {
+    "id": "tilted-plane",
+    "title": "Tilted plane",
+    "family": "surfaces",
+    "model": "z = x+0.4y on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/tilted-plane.svg"
+  },
+  {
+    "id": "parabolic-cylinder",
+    "title": "Parabolic cylinder",
+    "family": "surfaces",
+    "model": "z = x² on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/parabolic-cylinder.svg"
+  },
+  {
+    "id": "cubic-ridge",
+    "title": "Cubic ridge",
+    "family": "surfaces",
+    "model": "z = x³ on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/cubic-ridge.svg"
+  },
+  {
+    "id": "twisted-ripple",
+    "title": "Twisted ripple",
+    "family": "surfaces",
+    "model": "z = sin(5xy) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/twisted-ripple.svg"
+  },
+  {
+    "id": "smooth-step",
+    "title": "Smooth step",
+    "family": "surfaces",
+    "model": "z = tanh(4x+y) on [−1,1]²; r = hypot(x,y); oblique wireframe, height scaled per plate.",
+    "file": "surfaces/smooth-step.svg"
+  }
+]
