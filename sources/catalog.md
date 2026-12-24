@@ -41,3 +41,6 @@ Fourteen owner-provided videos were visually sampled and distilled into general 
 
 ### Via Brevis artwork
 The [artwork library](../artwork/README.md) consists of original formula-generated SVG paths. Manim CE's existing SVGMobject imports these assets directly. The artwork generator uses the Python standard library.
+
+### Parametric 3D artwork
+Original model definitions and meshes in [artwork3d](../artwork3d/README.md) use NumPy for sampling, the existing Manim CE Surface API for scene composition and Blender's built-in Wavefront importer for verification and previews. The catalog records the mathematical description and interpretation for each model. Geometry files contain no third-party meshes or footage.

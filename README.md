@@ -101,3 +101,6 @@ Pure mathematical tests and compilation are run separately from rendering. Rende
 
 ## Original artwork
 Browse the [100 reusable math and physics SVG plates](artwork/README.md), illustrated indexes, model catalog and Manim CE example.
+
+## Editable 3D artwork
+[100 three-dimensional models for Muse](artwork3d/README.md) include parametric geometry for Manim, downloadable OBJ + MTL packs and an [illustrated Blender gallery](artwork3d/gallery.jpg).
