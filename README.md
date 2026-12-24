@@ -1,6 +1,6 @@
 # Manim Theory Studio
 
-A private, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
+A public, reuse-first animation production repository for mathematics and theoretical physics concept explainers. **Simplify communication, not mathematics.** No mechanical engineering, CAD or machine animation scope.
 
 ## Version 0.2 — cinematic theory studio
 
